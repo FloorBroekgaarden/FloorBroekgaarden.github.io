@@ -14,7 +14,7 @@ author_profile: true
 
 <div class="news-item">
   <div class="news-date">Oct 28, 2026</div>
-  <div class="news-text"><img src="/images/news/10_28_2026/maryam-growl-meeting.png" class="news-img" alt="Screenshot of a Zoom meeting: Maryam Ahsan sharing a Jupyter notebook with a histogram of compact object masses from a GROWL simulation">🌟 Fantastic meeting led by <strong>Maryam Ahsan</strong> (Quaid-i-Azam University, Islamabad, Pakistan), who presented the first results of our <strong>GROWL</strong> (<strong>GR</strong>avitati<strong>O</strong>nal <strong>W</strong>ave paleonto<strong>L</strong>ogy) project! 🦖 In front of 10 collaborators, she walked us through how to use the latest tools to calculate and plot binary black hole mass distributions. 📊 This is just one of many results Maryam has led for our <a href="/support/">GROWL Task Force</a>, and she has been key in getting our next big project out (more about that soon!). 🚀 Maryam is nothing short of <strong>A-MA-ZING</strong> and has been an incredible, generous member of our UCSD research lab. 💖 Keep an eye out for her: she is currently applying for PhD positions! 🎓</div>
+  <div class="news-text"><img src="/images/news/10_28_2026/maryam-growl-meeting.png" class="news-img" alt="Screenshot of a Zoom meeting: Maryam Ahsan sharing a Jupyter notebook with a histogram of compact object masses from a GROWL simulation">🌟 Fantastic meeting led by <strong>Maryam Ahsan</strong> (Quaid-i-Azam University, Islamabad, Pakistan), who presented the first results of our <strong>GROWL</strong> (<strong>GR</strong>avitati<strong>O</strong>nal <strong>W</strong>ave pa<strong>L</strong>eontology) project! 🦖 In front of 10 collaborators, she walked us through how to use the latest tools to calculate and plot binary black hole mass distributions. 📊 This is just one of many results Maryam has led for our <a href="/growl/">GROWL Task Force</a>, and she has been key in getting our next big project out (more about that soon!). 🚀 Maryam is nothing short of <strong>A-MA-ZING</strong> and has been an incredible, generous member of our UCSD research lab. 💖 Keep an eye out for her: she is currently applying for PhD positions! 🎓</div>
 </div>
 
 <div class="news-item">
@@ -159,7 +159,7 @@ author_profile: true
 
 <div class="news-item">
   <div class="news-date">Jul 21, 2026</div>
-  <div class="news-text">🚀 <strong>A brand-new initiative!</strong> Our GW Paleontology lab has launched an exciting new experiment: the <strong>GROWL Task Force</strong> — an open community where participants from industry and students can follow the lab, get the news, and support and contribute to real research. Everyone gives something and everyone gets something back. Interested? Reach out to Floor, e.g. through our <a href="https://forms.gle/rr2kfbJ74pczVrvn7" target="_blank">interest form</a>! <a href="/support/">[learn more]</a></div>
+  <div class="news-text">🚀 <strong>A brand-new initiative!</strong> Our GW Paleontology lab has launched an exciting new experiment: the <strong>GROWL Task Force</strong> — an open community where participants from industry and students can follow the lab, get the news, and support and contribute to real research. Everyone gives something and everyone gets something back. Interested? Reach out to Floor, e.g. through our <a href="https://forms.gle/rr2kfbJ74pczVrvn7" target="_blank">interest form</a>! <a href="/growl/">[learn more]</a></div>
 </div>
 
 <div class="news-item">

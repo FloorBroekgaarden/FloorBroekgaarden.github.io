@@ -10,23 +10,9 @@ We want that science to be something people can be part of, not just read about 
 
 ## The GROWL Task Force
 
-The **GROWL Task Force** is our lab's initiative to open up gravitational-wave research to a wider community. It's an open community where anyone curious about gravitational-wave astrophysics can get involved. As a participant you can:
+The **GROWL Task Force** is our lab's initiative to open up gravitational-wave research to a wider community. Anyone curious about gravitational-wave astrophysics can follow the lab, get the news, and contribute to real science, working alongside us on our GROWL project. Industry participants contribute software and data-engineering expertise and mentor students, students gain mentorship and career pathways, and everyone gets a firsthand look at how science is done. Everyone gives something and everyone gets something back.
 
-- **Follow the lab** — see what we're actually working on, week to week
-- **Get the news** — updates, results, and behind-the-scenes stories from the group
-- **Contribute to real science** — work alongside us on genuine research problems, not simulations of research
-
-You don't need to be an astrophysicist to take part — just curious.
-
-## Why this works: doing science *with* the public, not *for* it
-
-What makes this sustainable rather than charitable is that value flows in every direction — no group is a pure recipient:
-
-- **Industry participants** contribute professional software and data-engineering expertise that academic groups often lack, and mentor students — and that work feeds back into the research tools everyone uses.
-- **The research** gives the public a firsthand, lived understanding of how publicly funded science actually works, and gives students mentorship and pathways into technical careers.
-- **Students**, in turn, help onboard and support new members.
-
-It's a community where everyone gives something and everyone gets something back — science done *with* the public, rather than handed down *to* it.
+> **[Learn more about GROWL and how to join the Task Force →](/growl/)**
 
 ## How to get involved
 

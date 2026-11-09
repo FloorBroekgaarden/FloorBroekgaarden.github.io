@@ -12,15 +12,9 @@ Interested in learning more about the lab or joining? Fill out this interest for
 
 ## Join the GROWL Task Force {#growl-task-force}
 
-The **GROWL Task Force** is our initiative to open up gravitational-wave research to people beyond the lab. Anyone, from the curious public to industry professionals and students anywhere, is welcome to join. As a participant you can:
+The **[GROWL Task Force](/growl/)** is our initiative to open up gravitational-wave research to people beyond the lab. Anyone, from the curious public to industry professionals and students anywhere, is welcome to follow the lab, get the news, and contribute to real science on our GROWL project. You don't need to be an astrophysicist to take part, just curious.
 
-- **Follow the lab** and see what we're working on, week to week;
-- **Get the news**: updates, results, and behind-the-scenes stories from the group;
-- **Contribute to real science** by working alongside us on genuine research problems.
-
-You don't need to be an astrophysicist to take part, just curious. Participants from industry bring software and data-engineering expertise, students get mentorship and new career pathways, and everyone gets a firsthand look at how science is done.
-
-**How to join:** reach out to Floor, for example by filling out our [interest form](https://forms.gle/rr2kfbJ74pczVrvn7) and mentioning the GROWL Task Force. More background is on the [Support the Lab](/support/) page.
+**[Learn more and find out how to join on the GROWL Task Force page →](/growl/#how-to-join)**
 
 ---
 
