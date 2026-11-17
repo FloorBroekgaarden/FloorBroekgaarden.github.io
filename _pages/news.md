@@ -13,6 +13,21 @@ author_profile: true
 </style>
 
 <div class="news-item">
+  <div class="news-date">Nov 16, 2026</div>
+  <div class="news-text">👋 We are very happy to have <strong>Ruichong Hu</strong> (UNLV) visiting our group for three weeks, since Nov 2! Welcome to UC San Diego, Ruichong!</div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Nov 13, 2026</div>
+  <div class="news-text">🔭 On Thursday and Friday (Nov 12–13), Floor attended the RCSA <a href="https://rescorp.org/scialog/early-science-with-the-lsst/" target="_blank"><strong>Scialog: Early Science with the LSST</strong></a> meeting in Tucson, Arizona, where she submitted a proposal (fingers crossed! 🤞). There were also lots of great discussions with other scientists about how to bring LSST science into the classroom and to more students.</div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Nov 5, 2026</div>
+  <div class="news-text"><img src="/images/news/11_05_2026/ruichong-hu-strand.jpg" class="news-img" alt="Ruichong Hu giving a talk in the STRAND seminar at UC San Diego"><img src="/images/news/11_05_2026/milan-pesta-strand.jpg" class="news-img" alt="Milan Pesta giving a talk in the STRAND seminar at UC San Diego">🎤 Double <a href="/strand/">STRAND</a> seminar! <strong>Ruichong Hu</strong> (UNLV) and <strong>Milan Pesta</strong> (OSU), who visited us on Nov 5, both gave a talk. Thank you both for the great talks and discussions!</div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Oct 28, 2026</div>
   <div class="news-text"><img src="/images/news/10_28_2026/maryam-growl-meeting.png" class="news-img" alt="Screenshot of a Zoom meeting: Maryam Ahsan sharing a Jupyter notebook with a histogram of compact object masses from a GROWL simulation">🌟 Fantastic meeting led by <strong>Maryam Ahsan</strong> (Quaid-i-Azam University, Islamabad, Pakistan), who presented the first results of our <strong>GROWL</strong> (<strong>GR</strong>avitati<strong>O</strong>nal <strong>W</strong>ave pa<strong>L</strong>eontology) project! 🦖 In front of 10 collaborators, she walked us through how to use the latest tools to calculate and plot binary black hole mass distributions. 📊 This is just one of many results Maryam has led for our <a href="/growl/">GROWL Task Force</a>, and she has been key in getting our next big project out (more about that soon!). 🚀 Maryam is nothing short of <strong>A-MA-ZING</strong> and has been an incredible, generous member of our UCSD research lab. 💖 Keep an eye out for her: she is currently applying for PhD positions! 🎓</div>
 </div>
@@ -37,7 +52,7 @@ author_profile: true
 
 <div class="news-item">
   <div class="news-date">Oct 15, 2026</div>
-  <div class="news-text">🎤 Honored to have been invited to give the <strong>colloquium at Clemson University</strong>! Such a nice department and amazing students. 🐯 Thank you for hosting me!</div>
+  <div class="news-text">🎤 Honored to have been invited to give the <strong>colloquium at Clemson University</strong>! Such a nice department and amazing students. 🐯 On the same day, Floor also gave a talk on <em>"The Most Productive Scientist Is a Happy Scientist: Things I Wish I Knew as a PhD Student, Postdoc, and Professor"</em> <a href="https://docs.google.com/presentation/d/1SoSOXPAlO79alNlUq8m0WI0Sfv9gz901/edit?usp=drive_link&ouid=118254398492368279059&rtpof=true&sd=true" target="_blank">[slides]</a>. Thank you for hosting me!</div>
 </div>
 
 <div class="news-item">
