@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Better late than never: applying to grad school"
+title: "PhD application advice (in Astro/Physics)"
 permalink: /grad-school-advice/
 author_profile: true
 ---
