@@ -24,6 +24,7 @@ Some advice and resources on applying to grad school (PhD programs), from writin
 <img src="/images/grad-school-advice/slide-2.png" alt="Write your story">
 <p>How did you decide, over the past ~4 years, to take on different opportunities and goals? And why are you applying to a PhD, at this school? The easiest way to start is to write down a list of things that make you happy, that you are proud of, or that are important to you (a "values affirmation").</p>
 <ul>
+  <li><strong><a href="http://www.loganpearcescience.com/resources.html">Logan Pearce's resources</a></strong>: example SOPs, SOP tips and lots more advice (really useful!)</li>
   <li><a href="https://astrobites.org/2018/08/17/what-does-success-mean-to-you/">"What does success mean to you?" (Astrobites)</a></li>
   <li><a href="https://www.reddit.com/r/Andromeda321/comments/fyjmpv/updated_so_you_want_to_be_an_astronomer/">"So you want to become an astronomer" (Yvette Cendes)</a></li>
   <li><a href="https://www.youtube.com/watch?v=IVQ3yH-Zusg">"How to become an Astrophysicist" (Dr Becky, UK-focused)</a></li>
