@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Applying to Grad School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=block" rel="stylesheet">
+<!--
+  Source for the "Applying to grad school" carousel.
+  Each .slide is 1080x1350 (4:5 portrait, Instagram/LinkedIn).
+  Render with scripts/grad-school-slides/render.sh
+  slides.html?s=3 shows only slide 3 (used for PNG export); no query = all slides (PDF export).
+-->
+<style>
+  :root {
+    --bg: #0f1a2e;
+    --bg2: #16243f;
+    --ink: #f4efe6;
+    --muted: #b7c0d3;
+    --accent: #f2b45a;
+    --accent2: #7fc8c2;
+    --card: rgba(255,255,255,0.06);
+    --line: rgba(255,255,255,0.14);
+  }
+  @page { size: 1080px 1350px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--bg); }
+  body { font-family: "Inter", system-ui, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: inherit; text-decoration: none; }
+
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden;
+    padding: 110px 96px 100px;
+    background:
+      radial-gradient(900px 600px at 105% -10%, rgba(242,180,90,0.16), transparent 60%),
+      radial-gradient(700px 700px at -20% 110%, rgba(127,200,194,0.13), transparent 60%),
+      linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+    display: flex; flex-direction: column;
+    page-break-after: always; break-after: page;
+  }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+  /* faint stars */
+  .slide::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .55;
+    background-image:
+      radial-gradient(1.6px 1.6px at 12% 18%, #fff, transparent),
+      radial-gradient(1.2px 1.2px at 78% 9%, #fff, transparent),
+      radial-gradient(1.4px 1.4px at 88% 42%, #fff, transparent),
+      radial-gradient(1px 1px at 33% 7%, #fff, transparent),
+      radial-gradient(1.2px 1.2px at 64% 88%, #fff, transparent),
+      radial-gradient(1px 1px at 8% 72%, #fff, transparent),
+      radial-gradient(1.4px 1.4px at 46% 95%, #fff, transparent),
+      radial-gradient(1px 1px at 95% 75%, #fff, transparent);
+  }
+  .slide > * { position: relative; flex: none; }
+  .slide > .spacer { flex: 1; }
+
+  .kicker { display: flex; align-items: center; gap: 18px; font-weight: 600; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  .num { display: inline-grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--accent); font-family: "Fraunces", serif; font-size: 32px; letter-spacing: 0; color: var(--accent); }
+  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 84px; line-height: 1.04; letter-spacing: -0.01em; margin-top: 34px; }
+  h1 em { font-style: italic; color: var(--accent); font-weight: 500; }
+  .lead { font-size: 36px; line-height: 1.42; color: var(--ink); margin-top: 36px; }
+  .lead b { color: var(--accent); font-weight: 600; }
+  .body { font-size: 31px; line-height: 1.5; color: var(--muted); margin-top: 26px; }
+  .body b { color: var(--ink); font-weight: 600; }
+
+  .spacer { flex: 1; }
+
+  .links { display: flex; flex-direction: column; gap: 18px; margin-top: 40px; }
+  .link {
+    display: flex; align-items: center; gap: 24px;
+    background: var(--card); border: 1.5px solid var(--line); border-radius: 22px;
+    padding: 22px 28px;
+  }
+  .link .ico { flex: none; width: 52px; height: 52px; border-radius: 14px; background: var(--accent); color: var(--bg); display: grid; place-items: center; font-size: 28px; font-weight: 700; }
+  .link .ico.teal { background: var(--accent2); }
+  .link .t { font-size: 29px; font-weight: 600; line-height: 1.25; color: var(--ink); }
+  .link .s { font-size: 23px; color: var(--muted); margin-top: 4px; }
+
+  .footer { display: flex; justify-content: space-between; align-items: center; font-size: 23px; color: var(--muted); border-top: 1.5px solid var(--line); padding-top: 26px; margin-top: 36px; }
+  .footer .url { color: var(--accent2); font-weight: 600; white-space: nowrap; }
+  .footer span:first-child { white-space: nowrap; margin-right: 20px; }
+
+  /* cover */
+  .cover h1 { font-size: 132px; margin-top: 60px; }
+  .cover .lead { font-size: 44px; margin-top: 48px; color: var(--ink); }
+  .swipe { font-size: 30px; font-weight: 600; color: var(--accent); margin-top: 40px; }
+  .toc { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 30px; margin-top: 70px; font-size: 27px; color: var(--muted); }
+  .toc li span { color: var(--accent); font-family: "Fraunces", serif; font-weight: 700; margin-right: 12px; }
+
+  /* comparison table */
+  .cmp { margin-top: 36px; border-radius: 22px; overflow: hidden; border: 1.5px solid var(--line); }
+  .cmp .row { display: grid; grid-template-columns: 1fr 1fr; }
+  .cmp .row > div { padding: 16px 22px; font-size: 24px; line-height: 1.38; }
+  .cmp .row + .row > div { border-top: 1.5px solid var(--line); }
+  .cmp .row > div:first-child { color: var(--muted); background: rgba(255,255,255,0.03); border-right: 1.5px solid var(--line); }
+  .cmp .row > div:last-child { color: var(--ink); background: rgba(127,200,194,0.08); }
+  .cmp .head > div { font-weight: 700; font-size: 22px; letter-spacing: .12em; text-transform: uppercase; }
+  .cmp .head > div:first-child { color: #e88b7a; }
+  .cmp .head > div:last-child { color: var(--accent2); }
+  .src { font-size: 21px; color: var(--muted); margin-top: 16px; }
+
+  .note { margin-top: 30px; padding: 30px 34px; border-radius: 22px; background: rgba(242,180,90,0.08); border: 1.5px solid rgba(242,180,90,0.35); }
+  .note .quote { margin-top: 0; border-left: none; padding-left: 0; font-size: 36px; }
+  .note .body { margin-top: 14px; font-size: 27px; line-height: 1.45; }
+  .quote { margin-top: 36px; padding-left: 30px; border-left: 5px solid var(--accent); font-family: "Fraunces", serif; font-size: 38px; line-height: 1.35; font-style: italic; color: var(--ink); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+  .chip { font-size: 25px; padding: 10px 22px; border-radius: 999px; border: 1.5px solid var(--line); color: var(--ink); background: var(--card); }
+
+  /* single-slide mode for PNG export */
+  body.one .slide { display: none; }
+  body.one .slide.show { display: flex; }
+</style>
+</head>
+<body>
+
+<!-- 0 · COVER -->
+<section class="slide cover">
+  <div class="kicker">Applying to grad school</div>
+  <h1>Better late <em>than never.</em></h1>
+  <p class="lead">Some advice and resources on applying to grad school (PhD programs), from writing your statement to asking the right questions once you get an offer.</p>
+  <ul class="toc">
+    <li><span>1</span>Write your story</li>
+    <li><span>2</span>Be specific</li>
+    <li><span>3</span>Workshops</li>
+    <li><span>4</span>Letters &amp; funding</li>
+    <li><span>5</span>Find programs</li>
+    <li><span>6</span>Interviews</li>
+    <li><span>7</span>Got an offer?</li>
+    <li><span>8</span>Other pathways</li>
+  </ul>
+  <div class="spacer"></div>
+  <div class="swipe">Swipe →</div>
+  <div class="footer"><span>Floor Broekgaarden</span><span class="url">floorbroekgaarden.github.io/grad-school-advice</span></div>
+</section>
+
+<!-- 1 · WRITE YOUR STORY -->
+<section class="slide">
+  <div class="kicker"><span class="num">1</span>Statement of purpose</div>
+  <h1>Write <em>your</em> story.</h1>
+  <p class="lead">How did you decide, over the past ~4 years, to take on different opportunities and goals? And <b>why are you applying to a PhD</b>, at <b>this</b> school?</p>
+  <p class="body"><b>Easiest way to start:</b> write down a list of things that make you happy, that you are proud of, or that are important to you (a “values affirmation”). Your story is in there.</p>
+  <div class="links">
+    <a class="link" href="https://astrobites.org/2018/08/17/what-does-success-mean-to-you/"><div class="ico">↗</div><div><div class="t">“What does success mean to you?”</div><div class="s">Astrobites</div></div></a>
+    <a class="link" href="https://www.reddit.com/r/Andromeda321/comments/fyjmpv/updated_so_you_want_to_be_an_astronomer/"><div class="ico teal">↗</div><div><div class="t">“So you want to become an astronomer”</div><div class="s">Yvette Cendes · + more on “how to become an astronomer”</div></div></a>
+  </div>
+  <div class="spacer"></div>
+  <div class="footer"><span>All links → </span><span class="url">floorbroekgaarden.github.io/grad-school-advice</span></div>
+</section>
+
+<!-- 2 · BE SPECIFIC -->
+<section class="slide">
+  <div class="kicker"><span class="num">2</span>Statement of purpose</div>
+  <h1>Be <em>specific.</em></h1>
+  <p class="body" style="font-size:30px">Describe actions, not just changes in your internal state. A statement of purpose turns your CV into a narrative. It is <b>not</b> a diary entry.</p>
+  <div class="cmp">
+    <div class="row head"><div>Vague</div><div>Concrete</div></div>
+    <div class="row"><div>I showed initiative in my second project in the lab.</div><div>Inspired by a question from my first project, I proposed a new research direction to the postdoc and PI of my lab.</div></div>
+    <div class="row"><div>During my first year, I became a more curious and capable scientist.</div><div>I explored the literature and proposed two alternative algorithms to make the experiment efficient.</div></div>
+    <div class="row"><div>I won the department’s Caroline S. Berenstain prize.</div><div>I won the department’s prize for top student among my cohort of 20 students.</div></div>
+  </div>
+  <div class="src">Examples: MIT Communication Lab, “Graduate School Personal Statement”</div>
+  <div class="links" style="margin-top:26px">
+    <a class="link" href="https://mitcommlab.mit.edu/be/commkit/graduate-school-personal-statement/"><div class="ico">↗</div><div><div class="t">Graduate school personal statement guide</div><div class="s">MIT Communication Lab</div></div></a>
+  </div>
+  <div class="spacer"></div>
+  <div class="footer"><span>All links → </span><span class="url">floorbroekgaarden.github.io/grad-school-advice</span></div>
+</section>
+
+<!-- 3 · WORKSHOPS -->
+<section class="slide">
+  <div class="kicker"><span class="num">3</span>Workshops</div>
+  <h1>Watch a workshop on the <em>why</em> &amp; <em>how.</em></h1>
+  <p class="body">Recorded workshops on applying to grad programs, with slides you can go back to while writing.</p>
+  <div class="links">
+    <a class="link" href="https://www.startastro.org/resources/community-workshops"><div class="ico">↗</div><div><div class="t">STARTastro Community Workshops</div><div class="s">UC San Diego · slides &amp; recordings</div></div></a>
+    <a class="link" href="https://www.youtube.com/watch?v=-N-M8MR0WPY"><div class="ico teal">▶</div><div><div class="t">Applying to graduate school</div><div class="s">Women+ of Color Project</div></div></a>
+    <a class="link" href="https://www.youtube.com/watch?v=5oQxATL08SM"><div class="ico teal">▶</div><div><div class="t">Statement of Purpose &amp; demystifying graduate admissions</div><div class="s">Women+ of Color Project</div></div></a>
+  </div>
+  <div class="spacer"></div>
+  <div class="footer"><span>All links → </span><span class="url">floorbroekgaarden.github.io/grad-school-advice</span></div>
+</section>
+
+<!-- 4 · LETTERS & FUNDING -->
+<section class="slide">
+  <div class="kicker"><span class="num">4</span>Letters &amp; funding</div>
+  <h1>Recommendation letters &amp; <em>fellowships.</em></h1>
+  <p class="body">Ask your letter writers early and give them what they need (your CV, draft statement, deadlines). And look into fellowships: some have deadlines before the PhD applications themselves.</p>
+  <div class="links">
+    <a class="link" href="https://www.youtube.com/watch?v=AstUVUGKf7E"><div class="ico teal">▶</div><div><div class="t">Recommendation letters</div><div class="s">Women+ of Color Project</div></div></a>
+    <a class="link" href="https://www.youtube.com/watch?v=UynK5ZarDR8"><div class="ico teal">▶</div><div><div class="t">Fellowships &amp; funding</div><div class="s">Women+ of Color Project</div></div></a>
+    <a class="link" href="https://astrobites.org/2018/04/27/list-of-major-us-fellowships-for-astronomy-students/"><div class="ico">↗</div><div><div class="t">Major US fellowships list</div><div class="s">Astrobites</div></div></a>
+    <a class="link" href="https://docs.google.com/spreadsheets/d/1V_pvhqWliwqLhAVcXikxAEuJPD4mwwgl9LEgOnzN-zM/edit?gid=1417047090"><div class="ico">↗</div><div><div class="t">STEAM funding spreadsheet</div><div class="s">community list of fellowships &amp; funding</div></div></a>
+  </div>
+  <div class="spacer"></div>
+  <div class="footer"><span>All links → </span><span class="url">floorbroekgaarden.github.io/grad-school-advice</span></div>
+</section>
+
+<!-- 5 · FIND PROGRAMS -->
+<section class="slide">
+  <div class="kicker"><span class="num">5</span>Where to apply</div>
+  <h1>Find programs <em>&amp; people</em> to work with.</h1>
+  <p class="body">Some fields keep community lists of institutions and researchers. A great starting point to find groups that match what <b>you</b> want to work on.</p>
+  <div class="links">
+    <a class="link" href="https://docs.google.com/spreadsheets/d/1Nbuc9yzjK9KooiFb73b6KH5UwWFcSd-A8soz2pq0Ffg/edit?usp=sharing"><div class="ico">↗</div><div><div class="t">Exoplanet-focused PhD programs</div><div class="s">list by Jennifer Burt</div></div></a>
+    <a class="link" href="https://docs.google.com/spreadsheets/d/1W6HHiQWOUEhZtFSDjgE0yWpfzRGZZ-hgDtVutW0pO-o/edit"><div class="ico">↗</div><div><div class="t">Gravitational-wave host institutes</div><div class="s">community list</div></div></a>
+  </div>
+  <div class="spacer"></div>
+  <div class="footer"><span>All links → </span><span class="url">floorbroekgaarden.github.io/grad-school-advice</span></div>
+</section>
+
+<!-- 6 · INTERVIEWS -->
+<section class="slide">
+  <div class="kicker"><span class="num">6</span>Interviews</div>
+  <h1>Got an <em>interview?</em></h1>
+  <p class="lead">Interviews often happen in <b>January / February</b>.</p>
+  <p class="body">Practice talking about your research and why you want to do a PhD. These two lists have example questions and advice:</p>
+  <div class="links">
+    <a class="link" href="https://twitter.com/MiaDoesAstro/status/1482947935562350599"><div class="ico">↗</div><div><div class="t">Grad program interview tips</div><div class="s">Mia de los Reyes</div></div></a>
+    <a class="link" href="https://www.reddit.com/r/gradadmissions/comments/a4vpc4/master_list_of_interview_questions/"><div class="ico">↗</div><div><div class="t">Master list of interview questions</div><div class="s">r/gradadmissions</div></div></a>
+  </div>
+  <div class="spacer"></div>
+  <div class="footer"><span>All links → </span><span class="url">floorbroekgaarden.github.io/grad-school-advice</span></div>
+</section>
+
+<!-- 7 · OFFER -->
+<section class="slide">
+  <div class="kicker"><span class="num">7</span>Offers</div>
+  <h1>Got an <em>offer?</em> Ask questions.</h1>
+  <p class="body">You are choosing them too. Ask about advising, funding, the courses and qualifying exams, and how happy the current students are.</p>
+  <div class="links">
+    <a class="link" href="https://t.co/LSNW09sQvh"><div class="ico">↗</div><div><div class="t">Questions to ask graduate programs</div><div class="s">a list to bring to visits &amp; calls</div></div></a>
+  </div>
+  <div class="spacer"></div>
+  <div class="note">
+    <p class="quote">I know these are busy, hectic weeks. But you’ve got this! ✨</p>
+    <p class="body">Be kind to yourself, and <b>sleep!</b> You have already done most of the work to get here; these last edits won’t make a major difference. Be proud of yourself, and <b>celebrate every submission</b>: each one is a day closer to the end of this pile of deadlines.</p>
+  </div>
+  <div class="footer"><span>All links &amp; more resources → </span><span class="url">floorbroekgaarden.github.io/grad-school-advice</span></div>
+</section>
+
+<!-- 8 · OTHER PATHWAYS -->
+<section class="slide">
+  <div class="kicker"><span class="num">8</span>Other pathways</div>
+  <h1>There is more than <em>one path</em> into research.</h1>
+  <p class="body">A PhD right after your bachelor’s is not the only route into (astrophysics) research. Other options include <b>(paid) Master’s programs</b>, <b>summer internships</b>, <b>bridge programs</b> and <b>post-bac positions</b>.</p>
+  <p class="quote" style="font-size:34px;margin-top:30px">Many paths are not straight, and that’s okay! ✨</p>
+  <div class="links" style="gap:14px;margin-top:32px">
+    <a class="link" href="https://www.astrobetter.com/wiki/Summer+Internships"><div class="ico">↗</div><div><div class="t">Summer internships wiki</div><div class="s">AstroBetter</div></div></a>
+    <a class="link" href="https://www.astrobetter.com/wiki/Masters+Bridge+Programs"><div class="ico">↗</div><div><div class="t">Master’s &amp; bridge programs</div><div class="s">AstroBetter</div></div></a>
+    <a class="link" href="https://docs.google.com/document/d/1yQFGidu6PL_Oif5jYfK4p1Xx7jXq96QYSccjdI8zGV8/edit?usp=sharing"><div class="ico teal">↗</div><div><div class="t">Post-BSc research opportunities guide</div><div class="s">post-bac positions</div></div></a>
+    <a class="link" href="https://www.nasa.gov/learning-resources/internship-programs/"><div class="ico teal">↗</div><div><div class="t">NASA internships · Space to Succeed</div><div class="s">all links on the website</div></div></a>
+  </div>
+  <div class="spacer"></div>
+  <div class="footer"><span>All links &amp; more resources → </span><span class="url">floorbroekgaarden.github.io/grad-school-advice</span></div>
+</section>
+
+<script>
+  var s = new URLSearchParams(location.search).get('s');
+  if (s !== null) {
+    document.body.classList.add('one');
+    document.querySelectorAll('.slide')[+s].classList.add('show');
+  }
+</script>
+</body>
+</html>

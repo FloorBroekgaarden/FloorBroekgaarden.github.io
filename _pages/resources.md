@@ -29,6 +29,8 @@ This page collects resources I have found useful or that were shared by colleagu
   <li><a href="https://www.spacetosucceed.org/">Space to Succeed</a> — internships &amp; opportunities in astronomy and space research</li>
 </ul>
 
+<h3><a href="/grad-school-advice/">Better late than never: advice &amp; resources on applying to grad school (slides)</a></h3>
+
 <h3>PhD Programs — General</h3>
 <ul>
   <li><a href="https://github.com/gwisk/gradguide">STEM PhD guide by George Iskander</a></li>
