@@ -68,6 +68,7 @@ This page collects resources I have found useful or that were shared by colleagu
   <li><a href="https://jobregister.aas.org/">AAS Job Register</a></li>
   <li><a href="https://twitter.com/MiaDoesAstro/status/1482947935562350599">Grad program interview tips (Mia de los Reyes)</a></li>
   <li><a href="https://www.reddit.com/r/gradadmissions/comments/a4vpc4/master_list_of_interview_questions/">Master list of interview questions</a></li>
+  <li><a href="https://docs.google.com/document/d/1FAWHxGJcDSvh78aJf7yEnnIlwmLHMG9jjLB-nE1CLmA/edit?tab=t.0">PhD interview questions list</a></li>
 </ul>
 
 <h3>Postdoc Positions — Overviews &amp; Guides</h3>

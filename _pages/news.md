@@ -23,6 +23,15 @@ author_profile: true
 </div>
 
 <div class="news-item">
+  <div class="news-date">Nov 25, 2026</div>
+  <div class="news-text"><img src="/images/news/11_25_2026/tyler-smith-massquerade-title.jpg" class="news-img" alt="Tyler Smith presenting the title slide of his talk 'MASSquerade: Impacts of Mass Ratio Reversals on Binary Black Hole Merger Rates and Mass Distributions' at the RESCEU-NBIA workshop"><img src="/images/news/11_25_2026/tyler-smith-merger-rate.jpg" class="news-img" alt="Tyler Smith pointing at a slide on the merger rate density of binary black holes"><img src="/images/news/11_25_2026/sasha-levina-title.jpg" class="news-img" alt="Sasha Levina in front of the title slide of her talk 'To peak or not to peak: How star formation history modeling shapes binary black hole masses'"><img src="/images/news/11_25_2026/sasha-levina-cosmic-fossils.jpg" class="news-img" alt="Sasha Levina presenting a slide titled 'Gravitational waves as cosmic fossils' with her own artwork of a dinosaur skull inside a black hole surrounded by stars"><img src="/images/news/11_25_2026/sasha-levina-conclusions.jpg" class="news-img" alt="Sasha Levina presenting her conclusions slide with a QR code to her ApJ 2026 paper"><img src="/images/news/11_25_2026/alex-migala-early-stars.jpg" class="news-img" alt="Alex Migala presenting a slide titled 'Can use gravitational waves to study these early stars'"><img src="/images/news/11_25_2026/alex-migala-merger-rate.jpg" class="news-img" alt="Alex Migala presenting a slide on the binary black hole merger rate split by progenitor birth metallicity">🇯🇵🎤 Our group was at the <strong>RESCEU-NBIA Workshop on Gravitational Waves</strong> at the <strong>University of Tokyo</strong>, with talks by <strong>Tyler Smith</strong>, <strong>Sasha Levina</strong>, and <strong>Alex Migala</strong>! 🌟<br><br>
+  🎭 <strong>Tyler</strong> presented <em>"MASSquerade: Impacts of Mass Ratio Reversals on Binary Black Hole Merger Rates and Mass Distributions"</em> <a href="/publications/#massquerade2026">[paper]</a><br>
+  🦖 <strong>Sasha</strong> presented <em>"To peak or not to peak: How star formation history modeling shapes binary black hole masses"</em>, with gravitational waves as "cosmic fossils" (art by Sasha herself!) <a href="/publications/#levina2026sfh">[paper]</a><br>
+  ✨ <strong>Alex</strong> showed how we can use gravitational waves to study the earliest stars, including preliminary results on how binary black hole merger rates depend on the birth metallicity of their progenitor stars.<br><br>
+  Great talks, everyone! 👏</div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Nov 16, 2026</div>
   <div class="news-text">👋 We are very happy to have <strong>Ruichong Hu</strong> (UNLV) visiting our group for three weeks, since Nov 2! Welcome to UC San Diego, Ruichong!</div>
 </div>
@@ -35,6 +44,11 @@ author_profile: true
 <div class="news-item">
   <div class="news-date">Nov 5, 2026</div>
   <div class="news-text"><img src="/images/news/11_05_2026/ruichong-hu-strand.jpg" class="news-img" alt="Ruichong Hu giving a talk in the STRAND seminar at UC San Diego"><img src="/images/news/11_05_2026/milan-pesta-strand.jpg" class="news-img" alt="Milan Pesta giving a talk in the STRAND seminar at UC San Diego">🎤 Double <a href="/strand/">STRAND</a> seminar! <strong>Ruichong Hu</strong> (UNLV) and <strong>Milan Pesta</strong> (OSU), who visited us on Nov 5, both gave a talk. Thank you both for the great talks and discussions!</div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Nov 3, 2026</div>
+  <div class="news-text">🎬✨ Fantastic! <strong>Sasha Levina</strong> explains her latest research in an <a href="https://www.instagram.com/reel/DfTHrFuAU6J/" target="_blank"><strong>Instagram reel</strong></a>. Go check it out! 🤩</div>
 </div>
 
 <div class="news-item">
