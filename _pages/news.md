@@ -13,6 +13,16 @@ author_profile: true
 </style>
 
 <div class="news-item">
+  <div class="news-date">Dec 1, 2026</div>
+  <div class="news-text">🔭✨ Congrats to <strong>Steffani Grondin</strong> on being awarded <strong>Keck time</strong>! 🎉 Steffani led the proposal (with Floor), and will observe ~11–13 <strong>post-common envelope white dwarf + main-sequence binary candidates</strong> for half a night on <strong>March 1, 2027</strong>. 🌌 With these observations, Steffani will measure the white dwarfs' atmospheric and physical post-common envelope parameters. Combined with stellar evolution models, these will let us infer the properties of the binaries' progenitors <em>before</em> the common envelope phase, and ultimately study the physics of how the common envelope is ejected, among other things. 💫 Fingers crossed for clear skies! 🤞</div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Dec 1, 2026</div>
+  <div class="news-text"><img src="/images/news/10_08_2026/alessi12-pce%20labeled.png" class="news-img" alt="Artist impression of Alessi12-PCE by Sasha Levina: a 1.06 solar-mass white dwarf and an M4V dwarf on a 6.99-hour orbit, in front of the Alessi 12 star cluster">📄🎉 <strong>Steffani Grondin</strong>'s Alessi12 post-common envelope binary <a href="https://doi.org/10.3847/1538-4357/aeac29" target="_blank">paper</a> is ✨officially✨ published in <strong>ApJ</strong>! 🥳 UC San Diego also wrote a <a href="https://today.ucsd.edu/story/probeing-short-lived-common-envelope-phase-binary-stars" target="_blank"><strong>press release</strong></a> about the work, with <strong>Sasha Levina</strong>'s amazing artist impression featured front and center! 🤩🎨 Steffani is thrilled to see it finished and thanks everyone for all the feedback, questions, and collaborations along the way. Huge congrats, Steffani! 💫 <a href="/publications/#grondin2026ce">[read more]</a></div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Nov 16, 2026</div>
   <div class="news-text">👋 We are very happy to have <strong>Ruichong Hu</strong> (UNLV) visiting our group for three weeks, since Nov 2! Welcome to UC San Diego, Ruichong!</div>
 </div>
