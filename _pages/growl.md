@@ -79,7 +79,7 @@ Task Force members work together and help each other, for example through our Di
 
 ## Who is involved?
 
-The Task Force is run by the GROWL Task Force Co-I Team: Floor Broekgaarden, Marko Ristić, Julia Haynes, Tyler Smith, Steffani Grondin, Melanie Santiago, Rhea Kumar, Sofia Alvarez Lopez, Sasha Levina, and Kyle Rocha. Members join from all over the world. For example, Maryam Ahsan (Quaid-i-Azam University, Islamabad, Pakistan) presented the first GROWL results to the group in October 2026. You can meet the rest of the lab on our [Research Group](/group/) page.
+The Task Force is run by the GROWL Task Force Co-I Team: Floor Broekgaarden, Marko Ristić, Julia Haynes, Tyler Smith, Steffani Grondin, Melanie Santiago, Rhea Kumar, Sofia Alvarez Lopez, Sasha Levina, and Kyle Rocha. Members join from all over the world. For example, Maryam Ahsan (Quaid-i-Azam University, Islamabad, Pakistan) presented the first GROWL results to the group in October 2026. You can find all current [GROWL Task Force members](/group/#growl-task-force), and meet the rest of the lab, on our [Research Group](/group/) page.
 
 Some milestones so far:
 

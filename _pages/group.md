@@ -67,12 +67,12 @@ author_profile: true
 <h2>Postdoctoral Fellows</h2>
 
 <div class="member-card">
-  <img src="/images/group/kyle-rocha.jpg" alt="Kyle Akira Rocha" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <img src="/images/marko-ristic.jpg" alt="Marko Ristić" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
   <div class="member-photo-placeholder" style="display:none;">No photo</div>
   <div class="member-info">
-    <h3><a href="https://ka-rocha.github.io" target="_blank">Kyle Akira Rocha</a></h3>
-    <p class="role">Postdoctoral Fellow in GWs and Compact Objects, UC San Diego</p>
-    <p>Kyle's research is on the theory of massive binary stellar evolution, including the formation and evolution of X-ray binaries, as well as detailed models for mass transfer interactions — from large-scale populations to individual systems. In his free time Kyle enjoys staying active outdoors by surfing and playing beach volleyball.</p>
+    <h3><a href="https://mristic.space/" target="_blank">Marko Ristić</a></h3>
+    <p class="role">ISTI Postdoctoral Fellow, LANL &mdash; Incoming Schmidt AI in Science Fellow, UC San Diego</p>
+    <p>Marko completed his PhD at the Rochester Institute of Technology in 2024. His research focuses on understanding the cosmic origins of heavy elements, Bayesian inference of transient phenomena, and surrogate modeling of detailed radiative transfer simulations. He has previously studied particle physics at CERN, laser characterization for the VIRGO collaboration, and is an APS Career Mentoring Fellow and National Mentoring Community mentor. In his free time, Marko enjoys strongman training and spending time with his family and their five cats.</p>
   </div>
 </div>
 
@@ -87,18 +87,28 @@ author_profile: true
 </div>
 
 <div class="member-card">
-  <img src="/images/marko-ristic.jpg" alt="Marko Ristić" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <img src="/images/group/kyle-rocha.jpg" alt="Kyle Akira Rocha" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
   <div class="member-photo-placeholder" style="display:none;">No photo</div>
   <div class="member-info">
-    <h3><a href="https://mristic.space/" target="_blank">Marko Ristić</a></h3>
-    <p class="role">ISTI Postdoctoral Fellow, LANL &mdash; Incoming Schmidt AI in Science Fellow, UC San Diego</p>
-    <p>Marko completed his PhD at the Rochester Institute of Technology in 2024. His research focuses on understanding the cosmic origins of heavy elements, Bayesian inference of transient phenomena, and surrogate modeling of detailed radiative transfer simulations. He has previously studied particle physics at CERN, laser characterization for the VIRGO collaboration, and is an APS Career Mentoring Fellow and National Mentoring Community mentor. In his free time, Marko enjoys strongman training and spending time with his family and their five cats.</p>
+    <h3><a href="https://ka-rocha.github.io" target="_blank">Kyle Akira Rocha</a></h3>
+    <p class="role">Postdoctoral Fellow in GWs and Compact Objects, UC San Diego</p>
+    <p>Kyle's research is on the theory of massive binary stellar evolution, including the formation and evolution of X-ray binaries, as well as detailed models for mass transfer interactions — from large-scale populations to individual systems. In his free time Kyle enjoys staying active outdoors by surfing and playing beach volleyball.</p>
   </div>
 </div>
 </div>
 
 <div class="group-section">
 <h2>PhD Students</h2>
+
+<div class="member-card">
+  <img src="/images/group/melanie-santiago.jpg" alt="Melanie Santiago" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-info">
+    <h3>Melanie Santiago</h3>
+    <p class="role">PhD Student, UC San Diego &mdash; m6santiago@ucsd.edu &mdash; <a href="https://melanie-santiago26.github.io/">website</a></p>
+    <p>Melanie's research focuses on using binary population synthesis codes, such as COMPAS, to study different progenitor populations of transient events and gravitational wave sources. She is particularly interested in the merging events associated with binary white dwarf and binary neutron star populations, and linking how different assumptions of binary evolution physics, such as common envelope evolution, affect their merger rates. Melanie loves running, hiking (especially near waterfalls), crocheting, reading, watching movies, and is working hard to become one of the trusted bakers of the group.</p>
+  </div>
+</div>
 
 <div class="member-card">
   <img src="/images/group/sasha-levina.jpg" alt="Sasha Levina" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
@@ -109,14 +119,16 @@ author_profile: true
     <p>Sasha's research explores the environments where binary black holes form and merge through the combination of cosmological simulations and the binary population synthesis code COMPAS. Her work focuses on improving star formation history and chemical enrichment assumptions in gravitational wave source population modeling. Outside of research, Sasha creates art — illustration, sewing, crochet, needle felting — expands her houseplant collection, tries new coffee shops, and goes tidepooling at the beach.</p>
   </div>
 </div>
+</div>
+
+<div class="group-section">
+<h2>Co-advised PhD Students</h2>
 
 <div class="member-card">
-  <img src="/images/group/melanie-santiago.jpg" alt="Melanie Santiago" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-photo-placeholder">No photo</div>
   <div class="member-info">
-    <h3>Melanie Santiago</h3>
-    <p class="role">PhD Student, UC San Diego &mdash; m6santiago@ucsd.edu &mdash; <a href="https://melanie-santiago26.github.io/">website</a></p>
-    <p>Melanie's research focuses on using binary population synthesis codes, such as COMPAS, to study different progenitor populations of transient events and gravitational wave sources. She is particularly interested in the merging events associated with binary white dwarf and binary neutron star populations, and linking how different assumptions of binary evolution physics, such as common envelope evolution, affect their merger rates. Melanie loves running, hiking (especially near waterfalls), crocheting, reading, watching movies, and is working hard to become one of the trusted bakers of the group.</p>
+    <h3>Sofia Alvarez Lopez</h3>
+    <p class="role">Co-advised PhD Student</p>
   </div>
 </div>
 
@@ -131,16 +143,6 @@ author_profile: true
 </div>
 
 <div class="member-card">
-  <img src="/images/shasha-arani.png" alt="Shasha Arani" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Shasha Arani (Shahed Shayan Arani)</h3>
-    <p class="role">Physics PhD Candidate, UC San Diego &mdash; sshayanarani@ucsd.edu</p>
-    <p>Shasha is a 4th-year PhD candidate specializing in particle astrophysics and cosmology. His research examines the thermal and gravitational signatures of primordial black holes in the early universe, the formation and stability of supermassive stars, and the interplay between ground-based experiments and cosmological probes of neutrinos. He also leads the Simons Array search for axion-like dark matter signatures and develops N-body gravitational evolution codes. In his free time, he plays violin, reads Proust and Dostoevsky, paints in watercolor, and each year disappears into Paris for a few weeks.</p>
-  </div>
-</div>
-
-<div class="member-card">
   <img src="/images/group/tyler-smith.jpg" alt="Tyler B. Smith" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
   <div class="member-photo-placeholder" style="display:none;">No photo</div>
   <div class="member-info">
@@ -149,10 +151,20 @@ author_profile: true
     <p>Tyler's research is focused on black holes, dark matter, and neutrinos. He combines theoretical modeling with computational methods to develop predictions testable against LIGO-Virgo-KAGRA and JWST data. He is deeply committed to mentorship and community building through SACNAS and the Physics and Community Excellence Program (PACE). Beyond academia he enjoys weightlifting and spending time with his family at the beach.</p>
   </div>
 </div>
+
+<div class="member-card">
+  <img src="/images/group/phil-van-lane.jpg" alt="Phil Van-Lane" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-info">
+    <h3>Phil Van-Lane</h3>
+    <p class="role">PhD Candidate, University of Toronto &mdash; Visiting Graduate Student, UC San Diego</p>
+    <p>Phil's research is focused on developing statistical, machine learning, and AI methodologies to study variability in low-mass stars, with the goal of improving age constraints for exoplanet hosts. Outside of work, he loves backcountry camping, canoeing, hiking, and sports such as hockey, tennis, and triathlons (and now surfing!).</p>
+  </div>
+</div>
 </div>
 
 <div class="group-section">
-<h2>Master's Students &amp; Post-baccalaureates</h2>
+<h2>MSc / Predoc Students</h2>
 
 <div class="member-card">
   <img src="/images/group/rhea-senthil-kumar.png" alt="Rhea Senthil Kumar" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
@@ -173,31 +185,10 @@ author_profile: true
     <p>Julia obtained her B.A. in Astrophysics from Columbia University in 2024, where she conducted research with the Cool Stars Lab. She works on using AI to compare population synthesis codes and on machine learning to identify brown dwarfs and accelerate their model generation. For fun, Julia loves to hike, play pickleball, and volleyball.</p>
   </div>
 </div>
-
 </div>
 
 <div class="group-section">
 <h2>Undergraduate Students</h2>
-
-<div class="member-card">
-  <img src="/images/group/laya-binu.png" alt="Laya Binu" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Laya Binu</h3>
-    <p class="role">Undergraduate Student, UC San Diego</p>
-    <p>Laya is majoring in Astronomy and Astrophysics. She is working on a project using StarTrack data to investigate the rates of binary black holes and binary neutron stars across redshift.</p>
-  </div>
-</div>
-
-<div class="member-card">
-  <img src="/images/group/ashleann-chen.jpg" alt="Ashleann Chen" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Ashleann Chen</h3>
-    <p class="role">4th-year Undergraduate, UC San Diego &mdash; asc005@ucsd.edu</p>
-    <p>Ashleann studies Physics with Specialization in Astrophysics. Her current research focuses on studying Primordial Black Holes through gravitational waves using data from COMPAS. Previously she studied the habitability of brown dwarfs and reduced spectroscopy data. She also works in rocketry with SEDS. During her free time, she enjoys running, volleyball, learning new recipes, and spending time with her cat.</p>
-  </div>
-</div>
 
 <div class="member-card">
   <img src="/images/group/araav-diwan.jpg" alt="Araav Diwan" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
@@ -206,56 +197,6 @@ author_profile: true
     <h3>Araav Diwan</h3>
     <p class="role">Undergraduate Student, UC San Diego &mdash; adiwan@ucsd.edu</p>
     <p>Araav is majoring in Physics. He is working on a project studying Primordial Black Holes (PBHs) through gravitational waves, using merger simulations and data from COMPAS.</p>
-  </div>
-</div>
-
-<div class="member-card">
-  <img src="/images/group/alexandre-franco.jpg" alt="Alexandre Riddell Franco" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Alexandre Riddell Franco</h3>
-    <p class="role">1st-year Undergraduate Student (Astronomy), UC San Diego &mdash; <a href="mailto:ariddellfranco@ucsd.edu">ariddellfranco@ucsd.edu</a></p>
-    <p>Alexandre is an undergraduate student at UCSD majoring in Astronomy and Astrophysics. His research focuses on computational astrophysics and binary stellar evolution. He works with the binary population synthesis framework POSYDON to model compact-object binary populations.</p>
-  </div>
-</div>
-
-<div class="member-card">
-  <img src="/images/group/saina-kadni.jpg" alt="Saina Kadni" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Saina Kadni</h3>
-    <p class="role">Undergraduate Student, UC San Diego</p>
-    <p>Saina is majoring in Physics with a specialization in Astrophysics. She is working on a project using COMPAS data to investigate models with different cosmic integration assumptions, and how these impact the expected properties and rates of binary black holes.</p>
-  </div>
-</div>
-
-<div class="member-card">
-  <img src="/images/group/manasvini-komandur.jpg" alt="Manasvini Komandur" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Manasvini Komandur</h3>
-    <p class="role">Undergraduate Student, UC San Diego</p>
-    <p>Manasvini is majoring in Physics. She is working on a project using SEVN data to investigate binary black hole and binary neutron star rates and properties across redshift.</p>
-  </div>
-</div>
-
-<div class="member-card">
-  <img src="/images/group/matthew-mccall.png" alt="Matthew McCall" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Matthew McCall</h3>
-    <p class="role">Undergraduate Student, UC San Diego &mdash; mmccall@ucsd.edu</p>
-    <p>Matthew is studying Astronomy and Astrophysics. His research previously focused on using SEVN data with Cosmic Integration code to calculate mass distributions and merger rates for binary black holes. He now works with COMPAS data to determine bottlenecks of double compact object formation.</p>
-  </div>
-</div>
-
-<div class="member-card">
-  <img src="/images/group/harry-miao.jpg" alt="Haoyu (Harry) Miao" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Haoyu (Harry) Miao</h3>
-    <p class="role">1st-year Undergraduate Student (Physics), UC San Diego &mdash; <a href="mailto:h3miao@ucsd.edu">h3miao@ucsd.edu</a></p>
-    <p>Harry is majoring in Physics. His research focuses on computational astrophysics and binary stellar evolution. He works with the binary population synthesis framework POSYDON to model compact-object binary populations and contribute to the development of the GROWL catalog.</p>
   </div>
 </div>
 
@@ -279,63 +220,40 @@ author_profile: true
   </div>
 </div>
 
-</div>
-
-<div class="group-section">
-<h2>High School Students</h2>
-
 <div class="member-card">
-  <img src="/images/group/khushi-karthikeyan.jpg" alt="Khushi Karthikeyan" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <img src="/images/group/laya-binu.png" alt="Laya Binu" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
   <div class="member-photo-placeholder" style="display:none;">No photo</div>
   <div class="member-info">
-    <h3>Khushi Karthikeyan</h3>
-    <p class="role">High School Student (Astronomy) &mdash; incoming undergraduate, University of Chicago &mdash; <a href="mailto:kjkarthikeyan1@gmail.com">kjkarthikeyan1@gmail.com</a></p>
+    <h3>Laya Binu</h3>
+    <p class="role">Undergraduate Student, UC San Diego</p>
+    <p>Laya is majoring in Astronomy and Astrophysics. She is working on a project using StarTrack data to investigate the rates of binary black holes and binary neutron stars across redshift.</p>
   </div>
 </div>
 
 <div class="member-card">
-  <img src="/images/group/meera-desawale.jpg" alt="Meera Desawale" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <img src="/images/group/caua-rodrigues.png" alt="Cauã Rodrigues de Oliveira" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
   <div class="member-photo-placeholder" style="display:none;">No photo</div>
   <div class="member-info">
-    <h3>Meera Desawale</h3>
-    <p class="role">High School Student (Astronomy) &mdash; <a href="mailto:desawale.meera@gmail.com">desawale.meera@gmail.com</a></p>
-  </div>
-</div>
-</div>
-
-<div class="group-section">
-<h2>Visiting Researchers &amp; External Collaborators</h2>
-
-<div class="member-card">
-  <img src="/files/amedeo-romagnolo.jpg" alt="Amedeo Romagnolo" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Amedeo Romagnolo</h3>
-    <p class="role">PhD Candidate, Nicolaus Copernicus Astronomical Centre, Warsaw &mdash; Visiting Fellow, UC San Diego &mdash; Incoming Postdoc, University of Padua</p>
-    <p>Amedeo works on the theoretical and computational evolution of the most massive stars in the universe, and how massive binaries across cosmic history evolve into couples of massive black holes detectable with gravitational wave observations. He is also involved in observational and theoretical research of habitable exoplanets, and in science-fiction projects.</p>
-  </div>
-</div>
-
-<div class="member-card">
-  <img src="/images/group/phil-van-lane.jpg" alt="Phil Van-Lane" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Phil Van-Lane</h3>
-    <p class="role">PhD Candidate, University of Toronto &mdash; Visiting Graduate Student, UC San Diego</p>
-    <p>Phil's research is focused on developing statistical, machine learning, and AI methodologies to study variability in low-mass stars, with the goal of improving age constraints for exoplanet hosts. Outside of work, he loves backcountry camping, canoeing, hiking, and sports such as hockey, tennis, and triathlons (and now surfing!).</p>
-  </div>
-</div>
-
-<div class="member-card">
-  <img src="/images/group/caua-rodrigues.png" alt="Cauã Rodrigues" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-  <div class="member-photo-placeholder" style="display:none;">No photo</div>
-  <div class="member-info">
-    <h3>Cauã Rodrigues</h3>
+    <h3>Cauã Rodrigues de Oliveira</h3>
     <p class="role">Undergraduate Student, Catholic University Center of Eastern Minas Gerais, Brazil</p>
     <p>Cauã is studying Software Engineering. He is working on black hole–neutron star mergers and their relationship with r-process enrichment in Ultra Faint Dwarf Galaxies.</p>
   </div>
 </div>
+</div>
 
+<div class="group-section">
+<h2 id="growl-task-force">GROWL Task Force</h2>
+
+<p style="font-size: 0.95em;">The <a href="/growl/">GROWL Task Force</a> is a community of students, industry professionals, and anyone curious about gravitational waves who work with our lab on GROWL, our main research project.</p>
+
+<h3 style="font-size: 1em; margin: 1.2em 0 0.4em;">UCSD</h3>
+<p style="font-size: 0.95em; line-height: 1.7;">Jayanth Bharadwaj &middot; Hsin Yu Ho &middot; Nicholas Rodriguez &middot; Edward Vu &middot; Gurchit Singh &middot; Saanika Kulkarni &middot; Alexandre Riddell Franco &middot; Naagaa Prachet Kadaba Pradeep &middot; Bridie O&#39;Boyle &middot; Hannah Misner &middot; Suoi-Nguon Pham &middot; Ivan Escobedo &middot; Christian Sanchez &middot; Sam Nasri &middot; Kiki Huang &middot; Shreyesh Vankina &middot; Aayan Lakhani &middot; Amany Alodeh &middot; Xingyu Chen &middot; Ja&#39;Mere Hamm &middot; Haoyu (Harry) Miao &middot; Ruochuan (Rica) Tang &middot; Sainirnay Mantrala</p>
+
+<h3 style="font-size: 1em; margin: 1.2em 0 0.4em;">Other Institutions &amp; Abroad</h3>
+<p style="font-size: 0.95em; line-height: 1.7;">Maryam Ahsan &middot; Harshvardhan (Harry) &middot; Tanush Agarwal &middot; Prathmesh Shashwat &middot; Teja Begari &middot; Samiksha Chaudhary &middot; Tanmoy Bhowmik &middot; Ethan Figureido &middot; Prathamesh Narayan Gupta &middot; Sabah Ud Din Ahmad &middot; Diego Vera &middot; Nourane Benmahammed &middot; Toni Akindemowo &middot; Amanda Medjaouri &middot; Hamza Ghani &middot; Lucas Chen &middot; Ananth Ramkumar &middot; Mike Steele</p>
+
+<h3 style="font-size: 1em; margin: 1.2em 0 0.4em;">Industry</h3>
+<p style="font-size: 0.95em; line-height: 1.7;">Ülgen Sarıkavak &middot; Kevin Hopp</p>
 
 </div>
 
@@ -347,7 +265,7 @@ author_profile: true
 <div class="member-card">
   <div class="member-photo-placeholder">No photo</div>
   <div class="member-info">
-    <h3>Jayjanth Bharadwaj</h3>
+    <h3>Jayanth Bharadwaj</h3>
     <p class="role">Undergraduate Student (Astronomy), UC San Diego</p>
   </div>
 </div>
@@ -401,7 +319,7 @@ author_profile: true
   <div class="member-photo-placeholder" style="display:none;">No photo</div>
   <div class="member-info">
     <h3><a href="https://www.fisk-vanderbilt-bridge.org/ayanah-cason" style="color:inherit;">Ayanah Cason</a></h3>
-    <p class="role">MSc Student, Fisk-Vanderbilt Bridge Program &mdash; <a href="mailto:ayanah1121@gmail.com">ayanah1121@gmail.com</a></p>
+    <p class="role">MSc Student, Fisk-Vanderbilt Bridge Program</p>
     <p>I use simulations to investigate the rates and metallicity dependence of suggested progenitors of radio loud- long Gamma-Ray Bursts. I am also interested in ethics and intersection of accessibility and inclusion of sciences.</p>
   </div>
 </div>
@@ -441,6 +359,69 @@ author_profile: true
 </div>
 
 <h3 style="color: #555; font-size: 1em; margin-bottom: 1em;">2025–2026</h3>
+
+<div class="member-card">
+  <img src="/images/shasha-arani.png" alt="Shasha Arani" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-info">
+    <h3>Shasha Arani (Shahed Shayan Arani)</h3>
+    <p class="role">Physics PhD Candidate, UC San Diego &mdash; sshayanarani@ucsd.edu</p>
+  </div>
+</div>
+
+<div class="member-card">
+  <img src="/images/group/ashleann-chen.jpg" alt="Ashleann Chen" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-info">
+    <h3>Ashleann Chen</h3>
+    <p class="role">4th-year Undergraduate, UC San Diego &mdash; asc005@ucsd.edu</p>
+  </div>
+</div>
+
+<div class="member-card">
+  <img src="/images/group/saina-kadni.jpg" alt="Saina Kadni" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-info">
+    <h3>Saina Kadni</h3>
+    <p class="role">Undergraduate Student, UC San Diego</p>
+  </div>
+</div>
+
+<div class="member-card">
+  <img src="/images/group/manasvini-komandur.jpg" alt="Manasvini Komandur" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-info">
+    <h3>Manasvini Komandur</h3>
+    <p class="role">Undergraduate Student, UC San Diego</p>
+  </div>
+</div>
+
+<div class="member-card">
+  <img src="/images/group/matthew-mccall.png" alt="Matthew McCall" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-info">
+    <h3>Matthew McCall</h3>
+    <p class="role">Undergraduate Student, UC San Diego &mdash; mmccall@ucsd.edu</p>
+  </div>
+</div>
+
+<div class="member-card">
+  <img src="/images/group/khushi-karthikeyan.jpg" alt="Khushi Karthikeyan" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-info">
+    <h3>Khushi Karthikeyan</h3>
+    <p class="role">High School Student (Astronomy) &mdash; incoming undergraduate, University of Chicago</p>
+  </div>
+</div>
+
+<div class="member-card">
+  <img src="/images/group/meera-desawale.jpg" alt="Meera Desawale" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+  <div class="member-photo-placeholder" style="display:none;">No photo</div>
+  <div class="member-info">
+    <h3>Meera Desawale</h3>
+    <p class="role">High School Student (Astronomy)</p>
+  </div>
+</div>
 
 <div class="member-card">
   <img src="/images/esther-park.png" alt="Esther Park" class="member-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
