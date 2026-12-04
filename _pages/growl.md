@@ -27,6 +27,94 @@ In the end, we want to know which predictions (for example merger rates, delay t
 
 GROWL is funded by the National Science Foundation (Award [#2606407](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2606407), Oct 2026 – Sep 2029). You can read more about the grant on the [Publications](/publications/#nsf2026growl) page, and about our science on the [Research](/research/) page.
 
+New to the Task Force? Start with our big-picture guide below (click to expand), or open it as a [Google Doc](https://docs.google.com/document/d/1A6uAhbYImnXyU12__h7iL_1sdQIEElY-/edit?usp=sharing).
+
+<style>
+.growl-guide { border: 1px solid rgba(128,128,128,0.35); border-radius: 6px; margin: 1.2em 0 1.5em; }
+.growl-guide[open] { border-color: rgba(128,128,128,0.6); }
+.growl-guide summary { padding: 0.85em 1.1em; cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: center; user-select: none; }
+.growl-guide summary::-webkit-details-marker { display: none; }
+.growl-guide summary::after { content: "＋"; font-size: 1.1em; opacity: 0.6; font-weight: 300; }
+.growl-guide[open] summary::after { content: "－"; }
+.growl-guide .guide-content { padding: 0.5em 1.4em 1.4em; border-top: 1px solid rgba(128,128,128,0.25); font-size: 0.95em; line-height: 1.75; }
+.growl-guide .guide-content p { margin: 0.7em 0 0.9em; }
+.growl-guide .guide-content h3 { margin-top: 1.6em; }
+.growl-guide figure { margin: 1.8em 0; }
+.growl-guide figure img { width: 100%; height: auto; border-radius: 4px; background: #fff; }
+.growl-guide figcaption { font-size: 0.85em; opacity: 0.8; margin-top: 0.5em; }
+.growl-guide .guide-refs { font-size: 0.85em; }
+</style>
+
+<details class="growl-guide" id="growl-guide">
+  <summary onclick="var d=this.closest('details');setTimeout(function(){if(d.open)history.replaceState(null,'','#'+d.id);else history.replaceState(null,'',location.pathname);},0)">Welcome to Gravitational-Wave Paleontology: a big-picture guide to GROWL and MUSEUM</summary>
+  <div class="guide-content">
+
+<p><em>The GROWL Catalog and the MUSEUM Project: a big-picture guide for new Task Force members.</em> <a href="https://docs.google.com/document/d/1A6uAhbYImnXyU12__h7iL_1sdQIEElY-/edit?usp=sharing" target="_blank">[open as Google Doc]</a></p>
+
+<h3>Our mission</h3>
+<p>Welcome to the UC San Diego Gravitational-Wave Paleontology Lab. Our mission is to open and lead a new frontier: reconstructing the history of massive stars and compact objects across cosmic time, using gravitational waves as cosmic fossils. We want to transform gravitational-wave astronomy from the discovery of individual events into a precision population science, one capable of revealing how massive stars form, evolve, interact, explode, and shape the Universe.</p>
+<p>Gravitational waves, ripples in spacetime itself, were first detected in 2015 from a pair of colliding black holes (Abbott et al. 2016). Since then the catalog of black-hole mergers has grown past two hundred, and with next-generation observatories such as Cosmic Explorer it will reach thousands, and eventually millions, over the next two decades (Broekgaarden 2024). Each merger is a fossil: the endpoint of two massive stars that forged most of the oxygen we breathe, shaped galaxies, and lit up the early Universe, yet have long since vanished from view and are now reachable only through gravitational waves.</p>
+<p>That is the promise. This guide explains the obstacle standing between us and it, and the two frameworks this Task Force is building to get past it: the GROWL catalog and the MUSEUM project.</p>
+
+<h3>The problem: more data than understanding</h3>
+<p>Across the sciences we now generate far more data and simulations than we can understand, and AI is widening that gap faster than ever. Scientific progress, though, is measured not by how much we produce but by how much physical understanding we extract: whether we can uncover the mechanisms behind what we observe.</p>
+<p>In our field the gap is sharpest in simulations. A gravitational-wave signal records only the endpoint of a merger, not the progenitor stars or the pathway that brought them together. To reconstruct how these systems formed, we confront the observed populations with population-synthesis simulations: models of how binary stars evolve into merging black holes and neutron stars. These simulations are expensive, uncertain, and typically carry more than a hundred physical assumptions each. So most studies stay inside a single code, explore a narrow slice of parameter space, and vary one parameter at a time.</p>
+<p>We call this the <strong>simulation silos</strong> problem. Each group works within its own code, stellar tracks, and prescriptions, and the differences between codes can be larger than the variation explored inside any one of them. Within a silo an answer comes easily; across silos the answers conflict, and we cannot tell which features in the data are physically real and which are artifacts of a single code.</p>
+<p>The clearest example is the peak near ten solar masses in the observed black-hole mass distribution (Figure 2 below). It is one of the most robust features in the gravitational-wave catalogs, and because it is the dominant peak it traces how most sources form, which makes it central to all population modeling. Yet recent studies attribute it to entirely different origins: stable mass transfer in isolated binaries (van Son et al. 2022), unstable common-envelope evolution (Willcox et al. 2025), and first-generation mergers in globular clusters (Ye et al. 2026). Worse, two of these opposite conclusions come from the same code, COMPAS, differing only in their assumptions. When a single code can point to two different formation channels for the same feature, the need to reason across simulations rather than one at a time becomes obvious.</p>
+
+<figure>
+  <img src="/images/growl/growl-10msun-peak.png" alt="Four panels showing the observed ~10 solar-mass peak in the binary black hole mass distribution and three studies explaining it with different formation channels">
+  <figcaption><strong>Figure 2: One feature, three explanations.</strong> The LVK GWTC-5 BBH primary-mass distribution shows a robust peak at ~10 M☉ (panel a), and three recent studies each explain it with a different channel. (b) Stable mass transfer in isolated binaries produces the peak (adapted from van Son et al. 2022). (c) Across model variations, common envelope (not stable mass transfer) produces the peak (Willcox et al. 2025); note this panel shows simulation counts versus chirp mass, not a rate density versus primary mass, illustrating how heterogeneous conventions frustrate even visual comparison. (d) First-generation mergers from dynamical assembly in globular clusters reproduce the peak (adapted from Ye et al. 2026). Each study varied its own model and reported its conclusion as robust, so from these results alone current GW data cannot be said to favor any one scenario. Analogous near-degeneracies exist for spins, mass ratios, and total masses.</figcaption>
+</figure>
+
+<h3>The GROWL catalog: a bird's-eye view across simulations</h3>
+<p>The field does not lack population-synthesis simulations. It lacks a way to understand them together. The <strong>GROWL catalog</strong> (the GRavitatiOnal-Wave paLeontology catalog) is our answer. It is the first unified, publicly available framework that standardizes massive-star simulations into a single interoperable landscape, without erasing their physical differences.</p>
+
+<figure>
+  <img src="/images/growl/growl-simulation-silos.png" alt="Two panels of merger rate versus percentage of systems experiencing unstable mass transfer: a single study on the left, and many studies across codes in the GROWL catalog on the right">
+  <figcaption><strong>Figure 1: The simulation-silo problem.</strong> Each point is a population-synthesis simulation; lines connect simulations that differ by a single parameter. Most studies occupy a limited region within a single code (left), so conclusions are drawn without the broader landscape (e.g. that 30–50% of BBHs form through unstable mass transfer, a common envelope). GROWL (right) breaks these silos by embedding simulations in a unified, diverse landscape that enables robust cross-model comparison. Panels show local BBH merger rate versus the fraction of systems experiencing common envelope evolution across codes. Adapted from Broekgaarden et al. (2026).</figcaption>
+</figure>
+
+<p>The idea is shown in Figure 1. Traditionally, each study occupies a small region of parameter space, and conclusions are drawn without the broader landscape (left). GROWL breaks these silos by embedding simulations from many codes in one diverse, comparable landscape (right), so we can explore the full parameter space at once and see which trends are common across codes and which are specific to a single silo. Our first GROWL papers, covering more than three thousand binary-star models, appeared this year (Broekgaarden et al. 2026a,b, Romagnolo 2026a,b) and already begin to separate the two.</p>
+<p>GROWL gives the field a permanent bird's-eye view. With it we can finally ask the right questions: which features in the observations the simulations can explain, which features are sensitive to model uncertainties, and which we cannot yet explain at all.</p>
+
+<h3>The MUSEUM project: from a collection to understanding</h3>
+<p>A catalog is a collection. Turning a collection into understanding is the job of <strong>MUSEUM</strong> (Mapping and Understanding Simulations via Emulation and Unified Metadata). Much like a natural history museum labels every specimen, MUSEUM tags every simulation with a first-of-its-kind physical-assumptions record that captures what each run actually assumed about its formation channel, code, and physics. These records are built with the help of large language models, and they let otherwise incompatible codes be compared directly for the first time.</p>
+<p>With that layer in place, MUSEUM maps which features appear and disappear across the landscape and what physics they connect to, isolating what is robust beyond any single silo. It extends GROWL across all proposed formation channels (Mandel &amp; Broekgaarden 2022) and systematically varies the cosmic star formation history, which our group has shown matters enormously for the massive stars that dominate gravitational-wave sources (Levina et al. 2026). That ties these fossils directly to what JWST and Roman now reveal about the early Universe.</p>
+<p>Together, GROWL and MUSEUM take us from a plethora of data to collective understanding: from the clean but conflicting claims of single models to a shared, open map of what our data can and cannot yet tell us.</p>
+
+<h3>Open, participatory science, and your role</h3>
+<p>We build this as open and participatory science. The Task Force trains dozens of people each year, from students to industry professionals, many with traditionally little access to astronomy research, as real contributors who add simulations and investigate the data. This is deliberate: bringing frontier research to people outside academia expands both our scientific capacity and who gets to do science.</p>
+<p>As a new member, you are joining that effort directly. You do not need to arrive an expert in binary stellar evolution. Over the coming weeks you will learn how our simulations are produced, how they enter the GROWL catalog, and how to ask which features in the gravitational-wave data they can and cannot explain. Your contributions, whether new simulations, new metadata, or new analysis, become part of the shared landscape the whole field can build on.</p>
+
+<h3>Why we need you</h3>
+<ol>
+  <li><p><strong>We need many hands, each contributing one model.</strong> The catalog grows through contribution. Producing and documenting a full population-synthesis model is a lot of work for any one person, but it becomes tractable when it is shared. If each member adds a single, well-documented model, then together, across the whole Task Force, we assemble a landscape that no single group could build alone. The work is distributed, but the impact is collective: many small contributions become the shared map the entire field can use. That is how a group of newcomers makes a genuine, lasting mark on the science. We would love for you to contribute to our monumental GROWL catalog effort by contributing a model. The combined catalog resulting from this will make a big impact in the field and there will be a lot of interesting science questions we can ask about binary black hole mergers, neutron stars, cosmological measurements (such as the cosmic star formation history or whether we can measure the Hubble constant using gravitational waves) and so much more with the catalog at hand. These bigger projects will become available once we have the first version of the catalog (planned for ~Nov/Dec 2026). Contributing a model is also a great way to learn about the astrophysics involved in our field: you will learn about binary stars, their evolution to form binary black holes (including supernovae, mass transfer, etc.) and about how we compare to gravitational-wave observations and what these observations can teach us about the (early) Universe and our place within it.</p></li>
+  <li><p><strong>We need software and data-architecture expertise (more advanced).</strong> Building GROWL and MUSEUM is, in large part, a serious software effort. It means designing data catalogs, structuring data and code so they stay consistent as many groups contribute at once, building dashboards and interfaces that make the landscape usable, and setting up the architecture that lets thousands of simulations from different codes live in one interoperable place. This is software-engineering and data-architect work, and it is precisely the expertise we most need to bring in from outside the group. If you come from a software or engineering background, you are not a spectator here; you are central to making the catalog work at all.</p></li>
+</ol>
+<p>Welcome aboard. Let's read the cosmic fossil record together.</p>
+
+<h3>Key references</h3>
+<ul class="guide-refs">
+  <li>Abbott, B. P., et al. (2016). Observation of Gravitational Waves from a Binary Black Hole Merger. Physical Review Letters, 116, 061102.</li>
+  <li>Broekgaarden, F. S. (2024). Visualizing the growth of the gravitational-wave catalog toward the next-generation era.</li>
+  <li>Mandel, I., &amp; Broekgaarden, F. S. (2022). Rates of compact object coalescences. Living Reviews in Relativity.</li>
+  <li>van Son, L. A. C., et al. (2022). No Peaks without Valleys: the stable mass transfer channel for gravitational-wave sources. The Astrophysical Journal.</li>
+  <li>Willcox, R., et al. (2025). Common-envelope origin of the ~10 solar-mass black-hole peak in the gravitational-wave mass distribution.</li>
+  <li>Ye, C., et al. (2026). First-generation black-hole mergers from dynamical assembly in globular clusters reproduce the ~10 solar-mass peak.</li>
+  <li>Broekgaarden, F. S., et al. (2026). The GROWL catalog: a unified, cross-code landscape of massive-star population-synthesis simulations (first papers).</li>
+  <li>Levina, A., et al. (2026). The cosmic star formation history as a systematic in gravitational-wave source populations.</li>
+</ul>
+
+  </div>
+</details>
+
+<script>
+  (function () {
+    if (location.hash === '#growl-guide') { var d = document.getElementById('growl-guide'); if (d) d.open = true; }
+  })();
+</script>
+
 ---
 
 ## What is the GROWL Task Force?
