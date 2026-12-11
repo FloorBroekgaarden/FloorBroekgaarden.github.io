@@ -28,6 +28,11 @@ author_profile: true
 </div>
 
 <div class="news-item">
+  <div class="news-date">Dec 11, 2026</div>
+  <div class="news-text">📄🎉 After working on it for <strong>over 5 years</strong>, GW Paleontology group member <strong><a href="https://mristic.space/" target="_blank">Marko Ristić</a></strong>'s paper <a href="https://arxiv.org/abs/2611.26534" target="_blank"><em>Outflow Properties from a Broad Range of GR&nu;RMHD Stellar-Mass Black Hole Accretion Disks</em></a> finally made its way to the arXiv! 🥳 The paper presents a library of <strong>25 general-relativistic magnetohydrodynamic accretion disk simulations with neutrino transport</strong>, the largest to date, and uses them to predict the outflow properties (mass ejection, velocities, morphology, and nucleosynthesis yields) that shape kilonova observations. Huge congrats, Marko! 💫 <a href="/publications/#ristic2026disks">[read more]</a></div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Dec 10, 2026</div>
   <div class="news-text">🎓🎉 Please join me in congratulating <strong>Rhea Senthil Kumar</strong> for her amazing and very thorough <strong>MS thesis</strong>, which was officially passed/approved this morning by her thesis committee! 🥳 Rhea will be graduating from her <strong>CSE MS in AI and Astrophysics</strong> this quarter! Huge congrats, Rhea! 💫</div>
 </div>
