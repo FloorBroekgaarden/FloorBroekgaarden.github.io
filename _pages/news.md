@@ -13,6 +13,16 @@ author_profile: true
 </style>
 
 <div class="news-item">
+  <div class="news-date">Dec 10, 2026</div>
+  <div class="news-text">🎓🎉 Please join me in congratulating <strong>Rhea Senthil Kumar</strong> for her amazing and very thorough <strong>MS thesis</strong>, which was officially passed/approved this morning by her thesis committee! 🥳 Rhea will be graduating from her <strong>CSE MS in AI and Astrophysics</strong> this quarter! Huge congrats, Rhea! 💫</div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Dec 3, 2026</div>
+  <div class="news-text"><img src="/images/news/12_03_2026/melanie-santiago-strand.jpg" class="news-img" alt="Melanie Santiago giving a STRAND seminar talk, presenting a slide titled 'Observational benchmarks to compare our results to' on double white dwarfs and D6 hypervelocity stars">🎤 Double <a href="/strand/">STRAND</a> seminar, including a fantastic talk by <strong>Melanie Santiago</strong> and a talk by <strong>Ania Lu</strong> (Perimeter)! Thank you both for the great talks and discussions!</div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Dec 1, 2026</div>
   <div class="news-text">🔭✨ Congrats to <strong>Steffani Grondin</strong> on being awarded <strong>Keck time</strong>! 🎉 Steffani led the proposal (with Floor), and will observe ~11–13 <strong>post-common envelope white dwarf + main-sequence binary candidates</strong> for half a night on <strong>March 1, 2027</strong>. 🌌 With these observations, Steffani will measure the white dwarfs' atmospheric and physical post-common envelope parameters. Combined with stellar evolution models, these will let us infer the properties of the binaries' progenitors <em>before</em> the common envelope phase, and ultimately study the physics of how the common envelope is ejected, among other things. 💫 Fingers crossed for clear skies! 🤞</div>
 </div>
