@@ -23,6 +23,11 @@ author_profile: true
 </div>
 
 <div class="news-item">
+  <div class="news-date">Dec 11, 2026</div>
+  <div class="news-text">🎉 A shout out to <strong>Kohki Uno</strong>'s new paper on population modeling of jetted radio emission from extreme mass-transferring compact object binaries: <a href="https://arxiv.org/abs/2611.23783" target="_blank"><em>The Population of Radio Hypernebulae from Mass-Transferring Massive Binaries</em></a>! 📡 The basic idea: systems like <strong>SS 433</strong> should exist throughout the Universe. Some of them may have even higher accretion power than the ones we see in our own Galaxy, and they should show up in extragalactic radio surveys. The populations come from <strong>COMPAS</strong> simulations, which the paper connects to lightcurve and transient modeling to predict what these sources look like on the sky. Floor is a co-author, along with many other fun people you might recognize 👀. Congrats to Kohki! Go check it out! 💫 <a href="/publications/#uno2026hypernebulae">[read more]</a></div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Dec 10, 2026</div>
   <div class="news-text">🎓🎉 Please join me in congratulating <strong>Rhea Senthil Kumar</strong> for her amazing and very thorough <strong>MS thesis</strong>, which was officially passed/approved this morning by her thesis committee! 🥳 Rhea will be graduating from her <strong>CSE MS in AI and Astrophysics</strong> this quarter! Huge congrats, Rhea! 💫</div>
 </div>
