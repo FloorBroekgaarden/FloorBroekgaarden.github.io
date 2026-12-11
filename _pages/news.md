@@ -13,6 +13,16 @@ author_profile: true
 </style>
 
 <div class="news-item">
+  <div class="news-date">Dec 11, 2026</div>
+  <div class="news-text">📄🎉 Please join me in congratulating <strong>Amedeo Romagnolo</strong> for getting his paper <a href="https://scixplorer.org/abs/2026arXiv260726147R/abstract" target="_blank"><em>Wind Atlas II</em></a> accepted for publication today! 🥳 Huge congrats, Amedeo! 💫 <a href="/publications/#romagnolo2026windatlas2">[read more]</a></div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Dec 11, 2026</div>
+  <div class="news-text">📄🎉 Paper day! Congrats to <strong>Sanika Khadkikar</strong> on her new paper on arXiv, <a href="https://scixplorer.org/abs/2026arXiv261208246K/abstract" target="_blank"><em>I Don't Think It's Gonna Be a Long, Long Time: Short Gamma-Ray Burst Observations Allow for Early Neutron Star Mergers</em></a>, with co-authors <strong>Mike Zevin</strong> and Floor, and with acknowledgements to people including <strong>Joseph Rodriguez</strong>! 💥 Using 68 short GRBs and their host galaxies, we find that GRB observations do not rule out, and likely favor, <strong>short delay times</strong>, and a delay time distribution that deviates from a power law at short delay times. 🌟 <a href="/publications/#khadkikar2026dtd">[read more]</a></div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Dec 10, 2026</div>
   <div class="news-text">🎓🎉 Please join me in congratulating <strong>Rhea Senthil Kumar</strong> for her amazing and very thorough <strong>MS thesis</strong>, which was officially passed/approved this morning by her thesis committee! 🥳 Rhea will be graduating from her <strong>CSE MS in AI and Astrophysics</strong> this quarter! Huge congrats, Rhea! 💫</div>
 </div>
