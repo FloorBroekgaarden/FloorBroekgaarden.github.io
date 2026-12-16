@@ -147,6 +147,121 @@ details[open] summary::after {
 
 <p class="blog-intro">Short posts, paper summaries, and research updates from the GW Paleontology Lab — covering both results from our group and highlights from the broader gravitational-wave and stellar astrophysics community. Meant as a resource for anyone wanting to stay up to date on the latest in gravitational-wave paleontology. Click any entry to expand it.</p>
 
+<details id="newsletter-winter2026">
+  <summary onclick="var d=this.closest('details');setTimeout(function(){if(d.open)history.replaceState(null,'','#'+d.id);else history.replaceState(null,'',location.pathname);},0)">📰 Lab Newsletter: Winter 2026 (what we've been up to since the summer) <span class="item-date">Dec 15, 2026</span></summary>
+  <div class="details-content">
+
+<style>
+.nl-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.6em; margin: 1.2em 0 0.4em; }
+.nl-photos img { width: 100%; height: 190px; object-fit: cover; border-radius: 4px; border: 1px solid #e8e8e8; }
+.nl-names { font-size: 0.93em; line-height: 1.7; }
+</style>
+
+<p>Hi everyone! It has been a very busy (and very fun) half year in the Gravitational-Wave Paleontology Lab. Here are the highlights since the summer of 2026: a new research community, a new NSF grant, new papers, awards, and a lot of talks. Thank you to everyone who made this possible! 🦖🌌</p>
+
+<div class="highlight-box"><strong>In short:</strong> we launched the GROWL Task Force, which now has 50+ members across the world; the NSF funded GROWL; we published two papers on software citation; Steffani won Keck time, an AAS mini-grant, and a press release for her ApJ paper; and Marko won an APS dissertation award.</div>
+
+<h2>🦖 The GROWL Task Force</h2>
+
+<p>In July we launched the <a href="/growl/">GROWL Task Force</a>: an open community of students, industry professionals, and anyone curious about gravitational waves who work with us on <strong>GROWL</strong> (GRavitatiOnal-Wave paLeontology), our main research project. GROWL brings together more than 10,000 population-synthesis simulations of black hole and neutron star mergers from many different codes, so that we can compare them in one place and find out which predictions hold up across models and which depend on uncertain stellar physics. The idea behind the Task Force is that everyone gives something and everyone gets something back. Students get research experience and a network of mentors, industry members bring software and data expertise, and together we build something no single group could build alone.</p>
+
+<p>Milestones so far:</p>
+<ul>
+  <li><strong>Jul 2026:</strong> we launched the GROWL Task Force.</li>
+  <li><strong>Aug 2026:</strong> the NSF funded GROWL (Award <a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2606407" target="_blank">#2606407</a>, Oct 2026 – Sep 2029). <a href="/publications/#nsf2026growl">[read more]</a></li>
+  <li><strong>Oct 2026:</strong> <strong>Maryam Ahsan</strong> (Quaid-i-Azam University, Islamabad, Pakistan) presented the first GROWL results to 10 collaborators, showing how to calculate and plot binary black hole mass distributions with our tools.</li>
+</ul>
+
+<div class="nl-photos" style="max-width: 420px; margin-left: auto; margin-right: auto;">
+  <img src="/images/news/10_28_2026/maryam-growl-meeting.png" alt="Maryam Ahsan presenting the first GROWL results to the Task Force">
+</div>
+<div class="fig-caption">Maryam Ahsan presenting the first GROWL results.</div>
+
+<p><strong>A huge thank you to all GROWL Task Force members!</strong></p>
+
+<p class="nl-names"><strong>Co-I Team:</strong> Floor Broekgaarden · Marko Ristić · Julia Haynes · Tyler Smith · Steffani Grondin · Melanie Santiago · Rhea Kumar · Sofia Alvarez Lopez · Sasha Levina · Kyle Rocha</p>
+
+<p class="nl-names"><strong>UC San Diego:</strong> Jayanth Bharadwaj · Hsin Yu Ho · Nicholas Rodriguez · Edward Vu · Gurchit Singh · Saanika Kulkarni · Alexandre Riddell Franco · Naagaa Prachet Kadaba Pradeep · Bridie O'Boyle · Hannah Misner · Suoi-Nguon Pham · Ivan Escobedo · Christian Sanchez · Sam Nasri · Kiki Huang · Shreyesh Vankina · Aayan Lakhani · Amany Alodeh · Xingyu Chen · Ja'Mere Hamm · Haoyu (Harry) Miao · Ruochuan (Rica) Tang · Sainirnay Mantrala</p>
+
+<p class="nl-names"><strong>Other institutions &amp; abroad:</strong> Maryam Ahsan · Harshvardhan (Harry) · Tanush Agarwal · Prathmesh Shashwat · Teja Begari · Samiksha Chaudhary · Tanmoy Bhowmik · Ethan Figureido · Prathamesh Narayan Gupta · Sabah Ud Din Ahmad · Diego Vera · Nourane Benmahammed · Toni Akindemowo · Amanda Medjaouri · Hamza Ghani · Lucas Chen · Ananth Ramkumar · Mike Steele</p>
+
+<p class="nl-names"><strong>Industry:</strong> Ülgen Sarıkavak · Kevin Hopp</p>
+
+<p>Want to join? Fill out our <a href="https://forms.gle/rr2kfbJ74pczVrvn7" target="_blank">interest form</a> and mention the GROWL Task Force.</p>
+
+<h2>💻 Software citation papers</h2>
+
+<p>Software underlies almost all modern research, but it is still cited inconsistently, which hurts both reproducibility and the people who build research software. This fall we published two papers on this, which grew out of the NASA-funded Software Citation Workshop at UC San Diego:</p>
+<ul>
+  <li><a href="https://arxiv.org/abs/2610.00528" target="_blank"><em>Best practices in software citation</em></a>, led by group member <strong>Phil Van-Lane</strong>, with a large collaboration. The paper looks at cultural barriers, community norms, gaps in technical infrastructure, and the new challenges of AI-assisted research. It gives recommendations for researchers, software developers, and journals, and argues that journal editors and publishers are the place where change can happen fastest. <a href="/publications/#vanlane2026software">[read more]</a></li>
+  <li><a href="https://arxiv.org/abs/2609.28622" target="_blank"><em>A Practical Primer on Software Citation in Research</em></a>: a short guide for (early-career) researchers on how to cite the software you use, and how to make your own software easy to cite, with examples from astronomy. With Phil Van-Lane, <strong>Sasha Levina</strong>, and many others. <a href="/publications/#broekgaarden2026software">[read more]</a></li>
+</ul>
+<p>Thank you to NASA HPOSS and TWSC for supporting this work!</p>
+
+<h2>🔭 Spotlight: Steffani Grondin</h2>
+
+<p>Postdoc <strong>Steffani Grondin</strong> had a fantastic half year:</p>
+<ul>
+  <li>Her paper on the post-common-envelope binary <strong>Alessi12-PCE</strong>, a framework that uses star clusters to link binaries before and after the common envelope, was published in <a href="https://doi.org/10.3847/1538-4357/aeac29" target="_blank">ApJ</a>, with a <a href="https://today.ucsd.edu/story/probeing-short-lived-common-envelope-phase-binary-stars" target="_blank">UC San Diego press release</a> featuring Sasha Levina's artist impression. <a href="/research-blog/#grondin2026ce">[blog post]</a></li>
+  <li>She was awarded <strong>Keck time</strong> as PI, and will observe 11–13 post-common-envelope white dwarf + main-sequence binaries on March 1, 2027.</li>
+  <li>She won an <strong>AAS EPD mini-grant</strong> (one of only ~5) to organize a workshop at the AAS meeting.</li>
+  <li>She is an <a href="https://aas.org/press/aas-announces-2026-shapley-lecturers" target="_blank">AAS Harlow Shapley Lecturer</a> for 2026.</li>
+  <li>She led an observing night at Lick Observatory for group members and undergraduate students, gave a talk in Ensenada, and presented at EuroWD in Vienna.</li>
+</ul>
+
+<div class="nl-photos">
+  <img src="/images/news/10_08_2026/alessi12-pce%20labeled.png" alt="Artist impression of Alessi12-PCE by Sasha Levina">
+  <img src="/images/news/09_17_2026/steffani_talk.jpg" alt="Steffani Grondin giving a talk on common envelope evolution in Ensenada">
+  <img src="/images/news/10_22_2026/AASminigrant.png" alt="AAS EPD mini-grant announcement">
+</div>
+<div class="fig-caption">Left: Sasha Levina's artist impression of Alessi12-PCE. Middle: Steffani speaking in Ensenada. Right: the AAS EPD mini-grant.</div>
+
+<h2>🏆 Awards and milestones</h2>
+<ul>
+  <li><strong>NSF grant for GROWL</strong> ($508k, 2026–2029), which also funds hands-on outreach demos for schools and UC San Diego events.</li>
+  <li><strong>Marko Ristić</strong> won a <strong>2026 GDS Outstanding Dissertation Award</strong> from the American Physical Society.</li>
+  <li><strong>Tyler Smith</strong> won the <strong>José Flores-Velázquez Endowment Award in Astrophysics</strong> from UC Irvine (June).</li>
+  <li><strong>Sasha Levina</strong> and <strong>Marko Ristić</strong> were selected for ACME visitor positions in Europe (June).</li>
+  <li><strong>Rhea Senthil Kumar</strong> passed her MS thesis in AI and Astrophysics. Congratulations, Rhea!</li>
+  <li><strong>Sasha Levina</strong> designed our new lab logos 🦖</li>
+</ul>
+
+<h2>📄 New papers</h2>
+<ul>
+  <li>Grondin et al.: a framework for linking pre- and post-common-envelope binaries using star clusters (ApJ). <a href="/research-blog/#grondin2026ce">[read more]</a></li>
+  <li>Levina et al.: how analytical star formation history models affect gravitational-wave source populations (ApJ). <a href="/research-blog/#levina2026sfh">[read more]</a></li>
+  <li>Romagnolo et al.: <em>Wind Atlas II</em>, accepted. <a href="/publications/#romagnolo2026windatlas2">[read more]</a></li>
+  <li>Ristić et al.: outflows from 25 GRνRMHD black hole accretion disk simulations, after 5+ years of work! <a href="/publications/#ristic2026disks">[read more]</a></li>
+  <li>Khadkikar, Zevin &amp; Broekgaarden: short GRBs allow for early neutron star mergers. <a href="/publications/#khadkikar2026dtd">[read more]</a></li>
+  <li>Broekgaarden: <em>Lower Your Rates</em>, on claims of a binary black hole merger-rate crisis. <a href="/publications/#broekgaarden2026lyr">[read more]</a></li>
+  <li>The two software citation papers above.</li>
+</ul>
+
+<h2>🎤 Talks, outreach, and lab life</h2>
+<p>Group members gave talks all over the world: <strong>Tyler Smith</strong>, <strong>Sasha Levina</strong>, and <strong>Alex Migala</strong> at the RESCEU-NBIA workshop in Tokyo; <strong>Joseph Rodriguez</strong>, <strong>Phil Van-Lane</strong>, <strong>Kyle Rocha</strong>, and Steffani in Ensenada; <strong>Melanie Santiago</strong> at EuroWD in Vienna and in STRAND; and STARTastro student <strong>Patricia Lau</strong> gave her first research talk. Floor gave colloquia at UNLV, Clemson, and Ohio State. We showed off our new gravity demo at the San Diego Dark Sky Festival in Julian, welcomed visitors Ruichong Hu (UNLV) and Milan Pesta (OSU), and Melanie organized a Breast Cancer Awareness 5K for the department. 💗</p>
+
+<div class="nl-photos">
+  <img src="/images/news/11_25_2026/sasha-levina-cosmic-fossils.jpg" alt="Sasha Levina presenting in Tokyo">
+  <img src="/images/news/11_25_2026/tyler-smith-merger-rate.jpg" alt="Tyler Smith presenting in Tokyo">
+  <img src="/images/news/26_08_16/20260815_190442.JPG" alt="Gravity demo at the San Diego Dark Sky Festival">
+  <img src="/images/news/10_20_2026/breast-cancer-awareness-5k.jpg" alt="Breast Cancer Awareness 5K organized by Melanie Santiago">
+  <img src="/images/gwp-news/26_08_6/Melanie-Poster-2026-08-06.png" alt="Melanie Santiago presenting her poster at EuroWD in Vienna">
+  <img src="/images/gwp-news/26_08_12/pat1.jpg" alt="Patricia Lau presenting at the UCSD Summer Research Conference">
+</div>
+<div class="fig-caption">Sasha and Tyler in Tokyo; the gravity demo in Julian; Melanie's 5K; Melanie at EuroWD; Patricia at the UCSD Summer Research Conference.</div>
+
+<!-- STUDENT SPOTLIGHT (optional): paste answers here
+<h2>🌟 Student spotlight</h2>
+<h3>Name, role</h3>
+<p>...</p>
+-->
+
+<p>For all updates, see our <a href="/news/">News</a> page. Happy holidays, and see you in 2027! ✨</p>
+<p><em>Floor and the GW Paleontology Lab</em></p>
+
+  </div>
+</details>
+
 <details id="ligo2026asharp">
   <summary onclick="var d=this.closest('details');setTimeout(function(){if(d.open)history.replaceState(null,'','#'+d.id);else history.replaceState(null,'',location.pathname);},0)">Sun et al. 2026 — LIGO A♯: Detector Design and Science Prospects Beyond A+ <span class="item-date">Aug 12, 2026</span></summary>
   <div class="details-content">
