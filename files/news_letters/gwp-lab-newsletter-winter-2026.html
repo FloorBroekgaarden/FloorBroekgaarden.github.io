@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GW Paleontology Lab Newsletter, Winter 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --night: #172126;
+    --night-2: #22313a;
+    --coral: #f2715a;
+    --gold: #fbbd55;
+    --sky: #9dd7ee;
+    --cream: #fbe9df;
+    --paper: #f6f4ef;
+    --ink: #1b2a33;
+    --muted: #5b6b75;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    background: #d9d6cf;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    font-size: 10.6pt;
+    line-height: 1.55;
+  }
+  a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(242,113,90,.6); }
+
+  /* One sheet of US Letter paper */
+  .page {
+    width: 8.5in;
+    height: 11in;
+    margin: 0.4in auto;
+    padding: 0.6in 0.65in;
+    background: var(--paper);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,.18);
+    display: flex;
+    flex-direction: column;
+  }
+  @page { size: letter; margin: 0; }
+  @media print {
+    body { background: none; }
+    .page { margin: 0; box-shadow: none; break-after: page; }
+    .page:last-child { break-after: auto; }
+  }
+
+  .kicker {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    font-size: 10pt;
+    color: var(--coral);
+    margin: 0 0 .25em;
+  }
+  h1, h2, h3 { font-family: "League Spartan", "Helvetica Neue", Arial, sans-serif; color: var(--night); margin: 0; }
+  h2 { font-size: 30pt; line-height: 1.02; font-weight: 800; letter-spacing: -.01em; margin-bottom: .45em; }
+  h3 { font-size: 14pt; font-weight: 700; margin: .9em 0 .3em; }
+  p { margin: 0 0 .75em; }
+  ul { margin: 0 0 .8em; padding-left: 1.15em; }
+  li { margin-bottom: .35em; }
+  li::marker { color: var(--coral); }
+
+  .photo { width: 100%; object-fit: cover; border-radius: 14px; display: block; }
+  .cap { font-size: 8.3pt; color: var(--muted); margin-top: .3em; line-height: 1.35; }
+
+  .card-dark {
+    background: var(--night);
+    color: #eef2f4;
+    border-radius: 16px;
+    padding: 1.1em 1.3em;
+  }
+  .card-dark .kicker { color: var(--gold); }
+  .card-dark h3 { color: #fff; }
+  .card-light {
+    background: #fff;
+    border-radius: 16px;
+    padding: 1em 1.25em;
+    border: 1px solid #e6e1d8;
+  }
+  .cols-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6em; }
+  .cols-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.2em; }
+  .spacer { flex: 1; }
+
+  .page-foot {
+    font-size: 7.8pt;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ddd6ca;
+    padding-top: .5em;
+    margin-top: .8em;
+  }
+
+  /* Cover */
+  .cover { background: var(--night); color: #fff; padding: 0.7in 0.75in 0.6in; }
+  .cover .kicker { color: var(--gold); font-size: 11pt; }
+  .cover h1 {
+    color: #fff;
+    font-size: 50pt;
+    line-height: .95;
+    font-weight: 800;
+    letter-spacing: -.015em;
+    margin: .15em 0 .2em;
+  }
+  .cover .edition {
+    font-family: "League Spartan", sans-serif;
+    color: var(--gold);
+    font-size: 26pt;
+    font-weight: 700;
+  }
+  .cover .logo { width: 5in; height: 5in; display: block; margin: .35in auto .15in; border-radius: 50%; object-fit: cover; }
+  .cover .tagline { text-align: center; color: var(--cream); font-size: 12pt; font-style: italic; opacity: .9; }
+  .cover .cover-foot { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10pt; color: #cfd8dc; }
+  .cover .cover-foot strong { color: #fff; display: block; font-size: 11pt; }
+  .stars { color: var(--coral); letter-spacing: .4em; }
+
+  /* At a glance list */
+  .glance { list-style: none; padding: 0; margin: .4em 0 0; }
+  .glance li { padding: .45em 0; border-bottom: 1px solid rgba(255,255,255,.12); margin: 0; }
+  .glance li:last-child { border-bottom: none; }
+  .glance strong { color: var(--gold); }
+
+  .coming .item { text-align: right; padding: .5em 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .coming .item:last-child { border-bottom: none; }
+  .coming .item b { display: block; font-size: 12.5pt; color: #fff; }
+  .coming .item span { color: #c8d3d8; font-size: 9.5pt; }
+
+  /* Timeline */
+  .timeline { list-style: none; padding: 0; margin: .3em 0 .9em; }
+  .timeline li { display: grid; grid-template-columns: 0.95in 1fr; gap: .8em; margin-bottom: .55em; }
+  .timeline .when {
+    font-family: "League Spartan", sans-serif; font-weight: 700; color: var(--coral);
+    font-size: 11.5pt; text-transform: uppercase; letter-spacing: .03em;
+  }
+
+  .banner {
+    background: var(--night);
+    color: #fff;
+    border-radius: 16px;
+    padding: 1em 1.3em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.2em;
+  }
+  .pill {
+    background: var(--gold);
+    color: var(--night);
+    border-radius: 999px;
+    padding: .6em 1.2em;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    border: none;
+  }
+
+  /* Papers */
+  .paper { padding: .6em 0 .6em .9em; border-left: 3px solid var(--sky); margin-bottom: .7em; background: #fff; border-radius: 0 10px 10px 0; padding-right: .9em; }
+  .paper .who { font-weight: 700; color: var(--night); }
+  .paper .where { font-size: 8.6pt; color: var(--muted); }
+  .paper.feature { border-left-color: var(--coral); }
+
+  /* Awards */
+  .award-col h4 {
+    font-family: "Inter", sans-serif; font-size: 8.8pt; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--coral); margin: 0 0 .5em; border-bottom: 2px solid var(--coral); padding-bottom: .3em;
+  }
+  .award { margin-bottom: .7em; line-height: 1.35; }
+  .award b { display: block; color: var(--night); }
+  .award span { font-size: 9.2pt; color: var(--muted); }
+
+  .grid-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5em; }
+  .grid-photos img { height: 1.55in; }
+
+  /* Names */
+  .names-block { margin-bottom: .8em; }
+  .names-block h4 {
+    font-family: "Inter", sans-serif; font-size: 8.8pt; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--coral); margin: 0 0 .25em;
+  }
+  .names-block p { font-size: 9.9pt; line-height: 1.6; margin: 0; }
+
+  /* Student spotlight */
+  .spot { background:#fff; border:1px solid #e6e1d8; border-radius:16px; padding:.75em 1.1em; margin-bottom:.6em; font-size:8.9pt; line-height:1.42; }
+  .spot .name { font-family:"League Spartan", sans-serif; font-size:16pt; font-weight:700; color:var(--night); margin:0; }
+  .spot .role { color:var(--coral); font-weight:600; font-size:9pt; margin-bottom:.45em; }
+  .spot dl { margin:0; }
+  .spot dt { font-weight:700; color:var(--night); font-size:7.9pt; letter-spacing:.08em; text-transform:uppercase; margin-top:.35em; }
+  .spot dd { margin:.1em 0 0; }
+  .spot .face { float:right; width:1.45in; height:1.75in; object-fit:cover; border-radius:12px; margin:0 0 .4em 1em; }
+  .spot .face-cap { float:right; clear:right; width:1.45in; font-size:7.4pt; color:var(--muted); margin:-.25em 0 .3em 1em; text-align:center; }
+  .spot .fun { background:var(--cream); border-radius:10px; padding:.45em .75em; margin-top:.55em; }
+
+  /* Support */
+  .support { background: var(--gold); color: var(--night); border-radius: 16px; padding: 1em 1.3em; }
+  .support .kicker { color: var(--night); opacity: .75; }
+  .support h3 { margin: .1em 0 .4em; font-size: 16pt; }
+  .support a { border-bottom-color: var(--night); }
+  /* Letter */
+  .letter {
+    background: #fff;
+    border-left: 5px solid var(--coral);
+    border-radius: 0 16px 16px 0;
+    padding: .95em 1.3em .6em;
+    font-size: 10.1pt;
+    line-height: 1.5;
+    box-shadow: 0 1px 0 #e6e1d8;
+  }
+  .letter p { margin-bottom: .6em; }
+  .letter .sign { margin-top: .7em; }
+  .letter .sign span { font-size: 8.8pt; color: var(--muted); }
+  .glance li { padding: .32em 0; font-size: 9.6pt; }
+  .coming .item { padding: .32em 0; }
+  .coming .item b { font-size: 11.5pt; }
+  .coming .item span { font-size: 9pt; }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1: COVER ============ -->
+<section class="page cover">
+  <div class="kicker">UC San Diego</div>
+  <h1>Gravitational&#8209;Wave<br>Paleontology Lab</h1>
+  <div class="edition">Winter 2026 Newsletter</div>
+  <img class="logo" src="../../images/gwp-news/26_08_05/Illustration10%20(9).png" alt="Gravitational Wave Paleontology Lab logo: a dinosaur skull inside a black hole surrounded by stars">
+  <div class="tagline">What we've been up to since the summer</div>
+  <div class="spacer"></div>
+  <div class="cover-foot">
+    <div>
+      <strong>Gravitational-Wave Paleontology Lab</strong>
+      Department of Astronomy &amp; Astrophysics, UC San Diego<br>
+      floorbroekgaarden.github.io
+    </div>
+    <div style="text-align:right;">
+      <span class="stars">★ ★ ★</span><br>
+      December 2026
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 2: FROM FLOOR ============ -->
+<section class="page">
+  <div class="kicker">A letter from Floor</div>
+  <h2>So proud of this group</h2>
+
+  <div class="letter">
+    <p>Dear friends, colleagues, and supporters of the lab,</p>
+
+    <p>As 2026 comes to a close, I want to start this newsletter by saying how really, <em>really</em> proud I am of everyone in the Gravitational-Wave Paleontology Lab. It has been quite the year. Group members started their first independent research projects and new positions at UC San Diego; got into their dream PhD and MS programs (including <strong>Leiden University</strong> and <strong>USC</strong>) and their dream REU programs; received internship, postdoc, and faculty offers; won fantastic fellowships and travel awards; finished major classes; got papers accepted; and gave their first international science presentations. One group member went from <strong>high-school dropout to earning a PhD</strong>. And some simply made it through a really rough time, which counts just as much.</p>
+
+    <p>We also did amazing outreach, with more initiatives coming up, including Steffani's workshop at the AAS meeting, and we got beautiful new lab logos thanks to <strong>Sasha Levina</strong>.</p>
+
+    <p>The initiative I am most proud of is <strong>GROWL</strong>: a brand-new effort to lower the bar to contribute to research. We started it this summer, and it has grown to <strong>50 students and members</strong> who have started onboarding, <strong>10 co-leaders</strong>, and <strong>4 weekly meetings</strong> attended by students from all over the world, from Bermuda to India to Europe and many US states, including local community college students, transfer students, and first-generation students. About <strong>20 members</strong> are now actively contributing to our first GROWL papers, which we hope to submit in the winter 2027 quarter. It has been such a fun experience to learn from so many different members.</p>
+
+    <p>I am very thankful to have spent this year with such an amazing group of people, who show time after time that you can be both an incredible scientist and a wonderful person and community member. ✨</p>
+
+    <p class="sign">With warm wishes for the holidays,<br><strong>Floor Broekgaarden</strong><br><span>Gravitational-Wave Paleontology Lab, UC San Diego</span></p>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="cols-2" style="align-items:stretch;">
+    <div class="card-dark">
+      <div class="kicker">At a glance</div>
+      <ul class="glance">
+        <li><strong>50</strong> GROWL members, <strong>10</strong> co-leaders, <strong>4</strong> weekly meetings</li>
+        <li><strong>$508k</strong> NSF grant to fund GROWL (2026–2029)</li>
+        <li><strong>2</strong> papers on software citation</li>
+        <li><strong>Keck time</strong>, an AAS mini-grant, and a press release for Steffani</li>
+        <li><strong>APS dissertation award</strong> for Marko</li>
+      </ul>
+    </div>
+    <div class="card-dark coming">
+      <div class="kicker" style="text-align:right;">Coming in 2027</div>
+      <div class="item"><b>Keck night</b><span>Steffani observes 11–13 post-common-envelope binaries on March 1, 2027.</span></div>
+      <div class="item"><b>AAS workshop</b><span>Organized by Steffani with her AAS EPD mini-grant.</span></div>
+      <div class="item"><b>First GROWL papers</b><span>~20 members are contributing; we hope to submit in winter quarter 2027.</span></div>
+    </div>
+  </div>
+
+  <div class="page-foot"><span>GW Paleontology Lab · Winter 2026 Newsletter</span><span>2</span></div>
+</section>
+
+<!-- ============ PAGE 3: GROWL ============ -->
+<section class="page">
+  <div class="kicker">Feature</div>
+  <h2>The GROWL Task Force 🦖</h2>
+
+  <p>In July we launched the <a href="https://floorbroekgaarden.github.io/growl/">GROWL Task Force</a>: an open community of students, industry professionals, and anyone curious about gravitational waves who work with us on <strong>GROWL</strong> (GRavitatiOnal-Wave paLeontology), our main research project.</p>
+
+  <p>GROWL brings together more than <strong>10,000 population-synthesis simulations</strong> of black hole and neutron star mergers from many different codes, so that we can compare them in one place and find out which predictions hold up across models and which depend on uncertain stellar physics.</p>
+
+  <p>The idea behind the Task Force is that everyone gives something and everyone gets something back. Students get research experience and a network of mentors, industry members bring software and data expertise, and together we build something no single group could build alone.</p>
+
+  <div class="cols-2" style="margin-top:.4em;">
+    <div>
+      <h3 style="margin-top:0;">Milestones so far</h3>
+      <ul class="timeline">
+        <li><span class="when">Jul 2026</span><span>We launched the GROWL Task Force.</span></li>
+        <li><span class="when">Aug 2026</span><span>The <strong>NSF funded GROWL</strong> (Award #2606407, Oct 2026 – Sep 2029), which also funds hands-on outreach demos for schools and UC San Diego events.</span></li>
+        <li><span class="when">Oct 2026</span><span><strong>Maryam Ahsan</strong> (Quaid-i-Azam University, Islamabad, Pakistan) presented the first GROWL results to 10 collaborators, showing how to calculate and plot binary black hole mass distributions with our tools.</span></li>
+        <li><span class="when">Dec 2026</span><span><strong>50</strong> members onboarding, <strong>10</strong> co-leaders, <strong>4</strong> weekly meetings, and ~<strong>20</strong> members writing our first GROWL papers.</span></li>
+      </ul>
+    </div>
+    <div>
+      <img class="photo" style="height:2.55in;" src="../../images/news/10_28_2026/maryam-growl-meeting.png" alt="Maryam Ahsan presenting the first GROWL results to the Task Force">
+      <div class="cap">Maryam Ahsan presenting the first GROWL results to the Task Force.</div>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="banner">
+    <div><strong>A huge thank you to all GROWL Task Force members!</strong> You can find everyone's names, and how to support GROWL, on the last page.</div>
+    <a class="pill" href="https://forms.gle/rr2kfbJ74pczVrvn7">Want to join? Fill out our interest form →</a>
+  </div>
+
+  <div class="page-foot"><span>GW Paleontology Lab · Winter 2026 Newsletter</span><span>3</span></div>
+</section>
+
+<!-- ============ PAGE 4: STEFFANI SPOTLIGHT ============ -->
+<section class="page">
+  <div class="kicker">Spotlight</div>
+  <h2>Steffani Grondin 🔭</h2>
+
+  <div class="cols-2" style="grid-template-columns: 1.15fr 1fr;">
+    <div>
+      <p>Postdoc <strong>Steffani Grondin</strong> studies one of the least understood phases in the life of a binary star: the <strong>common envelope</strong>, when one star swells up, engulfs its companion, and the two spiral together inside a shared envelope of gas.</p>
+      <ul>
+        <li>Her paper on the post-common-envelope binary <strong>Alessi12-PCE</strong>, a framework that uses star clusters to link binaries before and after the common envelope, was <strong>published in ApJ</strong>, with a <a href="https://today.ucsd.edu/story/probeing-short-lived-common-envelope-phase-binary-stars">UC San Diego press release</a> featuring Sasha Levina's artist impression.</li>
+        <li>She was awarded <strong>Keck time</strong> as PI, and will observe 11–13 post-common-envelope white dwarf + main-sequence binaries on March 1, 2027.</li>
+        <li>She won an <strong>AAS EPD mini-grant</strong> (one of only ~5) to organize a workshop at the AAS meeting.</li>
+        <li>She is an <strong>AAS Harlow Shapley Lecturer</strong> for 2026.</li>
+        <li>She led an observing night at <strong>Lick Observatory</strong> for group members and undergraduate students, gave a talk in Ensenada, and presented at EuroWD in Vienna.</li>
+      </ul>
+    </div>
+    <div>
+      <img class="photo" style="height:3.1in;" src="../../images/news/10_08_2026/alessi12-pce%20labeled.png" alt="Artist impression of Alessi12-PCE by Sasha Levina">
+      <div class="cap">Artist impression of Alessi12-PCE: a 1.06 M☉ white dwarf and an M dwarf on a 6.99-hour orbit. Art by Sasha Levina.</div>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="cols-2">
+    <div>
+      <img class="photo" style="height:2.3in;" src="../../images/news/09_17_2026/steffani_talk.jpg" alt="Steffani Grondin giving a talk on common envelope evolution in Ensenada">
+      <div class="cap">Steffani speaking in Ensenada.</div>
+    </div>
+    <div>
+      <img class="photo" style="height:2.3in; object-fit:contain; background:#fff;" src="../../images/news/10_22_2026/AASminigrant.png" alt="AAS EPD mini-grant announcement">
+      <div class="cap">The AAS EPD mini-grant.</div>
+    </div>
+  </div>
+
+  <div class="page-foot"><span>GW Paleontology Lab · Winter 2026 Newsletter</span><span>4</span></div>
+</section>
+
+<!-- ============ PAGE 5: RESEARCH ============ -->
+<section class="page">
+  <div class="kicker">Research highlights</div>
+  <h2>New papers 📄</h2>
+
+  <div class="paper feature">
+    <div class="who">Van-Lane et al. — Best practices in software citation</div>
+    Led by group member <strong>Phil Van-Lane</strong>, with a large collaboration. Looks at cultural barriers, community norms, gaps in technical infrastructure, and the new challenges of AI-assisted research, and argues that journal editors and publishers are where change can happen fastest.
+    <div class="where">arXiv:2610.00528</div>
+  </div>
+  <div class="paper feature">
+    <div class="who">Broekgaarden et al. — A Practical Primer on Software Citation in Research</div>
+    A short guide for (early-career) researchers on how to cite the software you use, and how to make your own software easy to cite, with examples from astronomy. With Phil Van-Lane, <strong>Sasha Levina</strong>, and many others.
+    <div class="where">arXiv:2609.28622</div>
+  </div>
+  <p style="font-size:9.2pt; color:var(--muted); margin:-.2em 0 .9em;">Both software citation papers grew out of the NASA-funded Software Citation Workshop at UC San Diego. Thank you to NASA HPOSS and TWSC for supporting this work!</p>
+
+  <div class="cols-2" style="gap:1.1em;">
+    <div>
+      <div class="paper">
+        <div class="who">Grondin et al. — ApJ</div>
+        A framework for linking pre- and post-common-envelope binaries using star clusters.
+      </div>
+      <div class="paper">
+        <div class="who">Levina et al. — ApJ</div>
+        How analytical star formation history models affect gravitational-wave source populations.
+      </div>
+      <div class="paper">
+        <div class="who">Romagnolo et al. — Wind Atlas II</div>
+        Black hole formation at solar metallicity, with 14 stellar wind prescriptions. Accepted in the Open Journal of Astrophysics.
+      </div>
+    </div>
+    <div>
+      <div class="paper">
+        <div class="who">Ristić et al.</div>
+        Outflows from 25 GRνRMHD black hole accretion disk simulations, after 5+ years of work!
+      </div>
+      <div class="paper">
+        <div class="who">Khadkikar, Broekgaarden &amp; Zevin</div>
+        Short gamma-ray bursts allow for early neutron star mergers.
+      </div>
+      <div class="paper">
+        <div class="who">Broekgaarden — Lower Your Rates</div>
+        On claims of a binary black hole merger-rate crisis. Accepted in the Open Journal of Astrophysics.
+      </div>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="banner">
+    <div>Read summaries of all our papers, with figures, on our website.</div>
+    <a class="pill" href="https://floorbroekgaarden.github.io/publications/">Publications →</a>
+  </div>
+
+  <div class="page-foot"><span>GW Paleontology Lab · Winter 2026 Newsletter</span><span>5</span></div>
+</section>
+
+<!-- ============ PAGE 6: AWARDS + LAB LIFE ============ -->
+<section class="page">
+  <div class="kicker">Awards and honors</div>
+  <h2>Congratulations to our honorees 🏆</h2>
+
+  <div class="cols-3">
+    <div class="award-col">
+      <h4>Grants</h4>
+      <div class="award"><b>NSF grant for GROWL</b><span>$508k, 2026–2029, including outreach demos for schools</span></div>
+      <div class="award"><b>Steffani Grondin</b><span>Keck time as PI, and an AAS EPD mini-grant</span></div>
+    </div>
+    <div class="award-col">
+      <h4>Awards</h4>
+      <div class="award"><b>Marko Ristić</b><span>2026 APS GDS Outstanding Dissertation Award</span></div>
+      <div class="award"><b>Tyler Smith</b><span>José Flores-Velázquez Endowment Award in Astrophysics, UC Irvine</span></div>
+      <div class="award"><b>Steffani Grondin</b><span>AAS Harlow Shapley Lecturer</span></div>
+    </div>
+    <div class="award-col">
+      <h4>Milestones</h4>
+      <div class="award"><b>Sasha Levina &amp; Marko Ristić</b><span>ACME visitor positions in Europe</span></div>
+      <div class="award"><b>Rhea Senthil Kumar</b><span>Passed her MS thesis in AI and Astrophysics</span></div>
+      <div class="award"><b>Sasha Levina</b><span>Designed our new lab logos 🦖</span></div>
+    </div>
+  </div>
+
+  <div class="kicker" style="margin-top:.9em;">Talks, outreach, and lab life</div>
+  <p>Group members gave talks all over the world: <strong>Tyler Smith</strong>, <strong>Sasha Levina</strong>, and <strong>Alex Migala</strong> at the RESCEU-NBIA workshop in Tokyo; <strong>Joseph Rodriguez</strong>, <strong>Phil Van-Lane</strong>, <strong>Kyle Rocha</strong>, and Steffani in Ensenada; <strong>Melanie Santiago</strong> at EuroWD in Vienna and in STRAND; and STARTastro student <strong>Patricia Lau</strong> gave her first research talk. Floor gave colloquia at UNLV, Clemson, and Ohio State. We showed off our new gravity demo at the San Diego Dark Sky Festival in Julian, welcomed visitors Ruichong Hu (UNLV) and Milan Pesta (OSU), and Melanie organized a Breast Cancer Awareness 5K for the department. 💗</p>
+
+  <div class="spacer"></div>
+
+  <div class="grid-photos">
+    <img class="photo" src="../../images/news/11_25_2026/sasha-levina-cosmic-fossils.jpg" alt="Sasha Levina presenting in Tokyo">
+    <img class="photo" src="../../images/news/11_25_2026/tyler-smith-merger-rate.jpg" alt="Tyler Smith presenting in Tokyo">
+    <img class="photo" src="../../images/news/26_08_16/20260815_190442.JPG" alt="Gravity demo at the San Diego Dark Sky Festival">
+    <img class="photo" src="../../images/news/10_20_2026/breast-cancer-awareness-5k.jpg" alt="Breast Cancer Awareness 5K organized by Melanie Santiago">
+    <img class="photo" src="../../images/gwp-news/26_08_6/Melanie-Poster-2026-08-06.png" alt="Melanie Santiago presenting her poster at EuroWD in Vienna">
+    <img class="photo" src="../../images/gwp-news/26_08_12/pat1.jpg" alt="Patricia Lau presenting at the UCSD Summer Research Conference">
+  </div>
+  <div class="cap">Top: Sasha and Tyler in Tokyo; the gravity demo in Julian. Bottom: Melanie's 5K; Melanie at EuroWD; Patricia at the UCSD Summer Research Conference.</div>
+
+  <div class="page-foot"><span>GW Paleontology Lab · Winter 2026 Newsletter</span><span>6</span></div>
+</section>
+
+<!-- ============ PAGE 7: STUDENT SPOTLIGHT ============ -->
+<section class="page">
+  <div class="kicker">Student spotlight</div>
+  <h2 style="margin-bottom:.3em;">Meet two of our students 🌟</h2>
+
+  <div class="spot">
+    <img class="face" src="../../images/news/12_15_2026/hsin-yu-ho-new-zealand.jpg" alt="Hsin-Yu Ho on a glacier hike in New Zealand">
+    <div class="face-cap">Hiking in New Zealand</div>
+    <div class="name">Hsin-Yu Ho</div>
+    <div class="role">Senior, Data Science, UC San Diego</div>
+    <dl>
+      <dt>Who I am and what I'm working on</dt>
+      <dd>I develop reproducible data-processing workflows and documentation for binary black hole simulations, to support the integration of the Broekgaarden et al. (2022) simulations into the GROWL research catalog.</dd>
+      <dt>A highlight from the past six months</dt>
+      <dd>I wrote code to compare populations of merging black holes across simulations and presented what I found at a lab meeting. It was exciting to work with data about something I'd been curious about since middle school.</dd>
+      <dt>Something I learned this year</dt>
+      <dd>I learned how much the assumptions behind a simulation matter. Before comparing two sets of results, I need to understand what each simulation assumed about how stars evolve.</dd>
+      <dt>What I'm excited about for 2027</dt>
+      <dd>I'm looking forward to bringing more simulation datasets into the catalog and making them easier for other researchers to use.</dd>
+    </dl>
+    <div class="fun"><strong>Fun fact:</strong> In middle school, I used to buy National Geographic magazines to read about black holes. 🕳️</div>
+  </div>
+
+  <div class="spot" style="margin-bottom:0;">
+    <img class="face" src="../../images/news/12_15_2026/rhea-senthil-kumar.jpg" alt="Portrait of Rhea Senthil Kumar">
+    <div class="name">Rhea Senthil Kumar</div>
+    <div class="role">M.S. in Computer Science and Engineering, UC San Diego</div>
+    <dl>
+      <dt>Who I am and what I'm working on</dt>
+      <dd>I'm a recent master's graduate in Computer Science and Engineering. My research sits at the intersection of machine learning and gravitational-wave astrophysics, developing generative models that accelerate simulations of merging black-hole populations and help us learn about the history of stars and galaxies from gravitational-wave observations.</dd>
+      <dt>A highlight from the past six months</dt>
+      <dd>One of my favorite parts of my master's has been getting to bridge computer science and astrophysics. I've really enjoyed introducing astrophysical problems to computer scientists at CS conferences and workshops, while also bringing ideas from astrophysics back into machine learning. Problems like sparse observations, high-dimensional parameter spaces, and expensive simulations have pushed me to think differently about generative modeling, emulators, and inference.</dd>
+      <dt>Something I learned this year</dt>
+      <dd>How much scientific conclusions can depend on how we explore uncertainty. In our black-hole population synthesis work, varying one parameter at a time seemed reasonable, but it missed important interactions between parameters and substantially underestimated the range of possible outcomes. It's made me much more conscious of the assumptions hidden in seemingly standard scientific workflows.</dd>
+      <dt>What I'm excited about for 2027</dt>
+      <dd>I'm excited to keep working on generative models that make computationally expensive scientific inference more accessible without compromising reliability, and to keep bringing ideas between the CS and astrophysics communities.</dd>
+    </dl>
+    <div class="fun"><strong>Fun fact:</strong> I'm a huge Studio Ghibli fan! During my undergraduate years at Berkeley, I taught a student-led course on Studio Ghibli films, exploring the historical and cultural context, themes, and influences of each film before watching it together. 🎬</div>
+  </div>
+
+  <div class="spacer"></div>
+  <div class="page-foot"><span>GW Paleontology Lab · Winter 2026 Newsletter</span><span>7</span></div>
+</section>
+
+<!-- ============ PAGE 8: WITH GRATITUDE ============ -->
+<section class="page">
+  <div class="kicker">With gratitude</div>
+  <h2>Thank you to the GROWL Task Force</h2>
+
+  <div class="card-light">
+    <div class="names-block">
+      <h4>Co-I Team</h4>
+      <p>Floor Broekgaarden · Marko Ristić · Julia Haynes · Tyler Smith · Steffani Grondin · Melanie Santiago · Rhea Kumar · Sofia Alvarez Lopez · Sasha Levina · Kyle Rocha</p>
+    </div>
+    <div class="names-block">
+      <h4>UC San Diego</h4>
+      <p>Jayanth Bharadwaj · Hsin Yu Ho · Nicholas Rodriguez · Edward Vu · Gurchit Singh · Saanika Kulkarni · Alexandre Riddell Franco · Naagaa Prachet Kadaba Pradeep · Bridie O'Boyle · Hannah Misner · Suoi-Nguon Pham · Ivan Escobedo · Christian Sanchez · Sam Nasri · Kiki Huang · Shreyesh Vankina · Aayan Lakhani · Amany Alodeh · Xingyu Chen · Ja'Mere Hamm · Haoyu (Harry) Miao · Ruochuan (Rica) Tang · Sainirnay Mantrala</p>
+    </div>
+    <div class="names-block">
+      <h4>Other institutions &amp; abroad</h4>
+      <p>Maryam Ahsan · Harshvardhan (Harry) · Tanush Agarwal · Prathmesh Shashwat · Teja Begari · Samiksha Chaudhary · Tanmoy Bhowmik · Ethan Figureido · Prathamesh Narayan Gupta · Sabah Ud Din Ahmad · Diego Vera · Nourane Benmahammed · Toni Akindemowo · Amanda Medjaouri · Hamza Ghani · Lucas Chen · Ananth Ramkumar · Mike Steele</p>
+    </div>
+    <div class="names-block" style="margin-bottom:0;">
+      <h4>Industry</h4>
+      <p>Ülgen Sarıkavak · Kevin Hopp</p>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="support">
+    <div class="kicker">Support GROWL</div>
+    <h3>Help us lower the bar to research 💛</h3>
+    <p>Would you like to support GROWL? You can donate through the <strong>UC San Diego Giving website</strong> at <a href="https://giveto.ucsd.edu/giving/home/"><strong>giveto.ucsd.edu/giving/home</strong></a>. To give to our research group specifically, search for <strong>Broekgaarden</strong> or <strong>Fund RP343</strong>.</p>
+    <p style="margin-bottom:0;">Your gift goes to GROWL students and their development, for example to pay for student internship opportunities, posters for them to present at conferences, and research materials such as external hard drives.</p>
+  </div>
+
+  <div class="card-dark" style="display:flex; gap:1.4em; align-items:center; margin-top:.8em;">
+    <img src="../../images/gwp-news/26_08_05/gwpaleontology%202%20text.png" alt="Gravitational Wave Paleontology Lab logo" style="width:1.7in; border-radius:12px;">
+    <div>
+      <div class="kicker">Stay in touch</div>
+      <p style="margin-bottom:.5em;">For all our updates, see the News page on our website: <strong>floorbroekgaarden.github.io/news</strong>. Want to join the GROWL Task Force? Fill out our <a href="https://forms.gle/rr2kfbJ74pczVrvn7">interest form</a> and mention the GROWL Task Force.</p>
+      <p style="margin:0;">Happy holidays, and see you in 2027! ✨<br><em>Floor and the GW Paleontology Lab</em></p>
+    </div>
+  </div>
+
+  <div class="page-foot"><span>GW Paleontology Lab · Winter 2026 Newsletter</span><span>8</span></div>
+</section>
+
+</body>
+</html>

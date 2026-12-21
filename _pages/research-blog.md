@@ -665,11 +665,24 @@ details[open] summary::after {
 </div>
 <div class="fig-caption">Sasha and Tyler in Tokyo; the gravity demo in Julian; Melanie's 5K; Melanie at EuroWD; Patricia at the UCSD Summer Research Conference.</div>
 
-<!-- STUDENT SPOTLIGHT (optional): paste answers here
 <h2>🌟 Student spotlight</h2>
-<h3>Name, role</h3>
-<p>...</p>
--->
+
+<h3>Hsin-Yu Ho, senior, Data Science</h3>
+<img src="/images/news/12_15_2026/hsin-yu-ho-new-zealand.jpg" alt="Hsin-Yu Ho on a glacier hike in New Zealand" style="float:right; width:180px; margin:0 0 0.6em 1em; border-radius:4px;">
+<p><strong>Who I am and what I'm working on:</strong> I develop reproducible data-processing workflows and documentation for binary black hole simulations, to support the integration of the Broekgaarden et al. (2022) simulations into the GROWL research catalog.</p>
+<p><strong>A highlight from the past six months:</strong> I wrote code to compare populations of merging black holes across simulations and presented what I found at a lab meeting. It was exciting to work with data about something I'd been curious about since middle school.</p>
+<p><strong>Something I learned this year:</strong> I learned how much the assumptions behind a simulation matter. Before comparing two sets of results, I need to understand what each simulation assumed about how stars evolve.</p>
+<p><strong>What I'm excited about for 2027:</strong> I'm looking forward to bringing more simulation datasets into the catalog and making them easier for other researchers to use.</p>
+<p><strong>Fun fact:</strong> In middle school, I used to buy National Geographic magazines to read about black holes.</p>
+
+<h3 style="clear:both;">Rhea Senthil Kumar, M.S. in Computer Science and Engineering</h3>
+<img src="/images/news/12_15_2026/rhea-senthil-kumar.jpg" alt="Portrait of Rhea Senthil Kumar" style="float:right; width:180px; margin:0 0 0.6em 1em; border-radius:4px;">
+<p><strong>Who I am and what I'm working on:</strong> I'm a recent master's graduate in Computer Science and Engineering from UC San Diego. My research sits at the intersection of machine learning and gravitational-wave astrophysics, developing generative models that accelerate simulations of merging black-hole populations and help us learn about the history of stars and galaxies from gravitational-wave observations.</p>
+<p><strong>A highlight from the past six months:</strong> One of my favorite parts of my master's has been getting to bridge computer science and astrophysics. I've really enjoyed introducing astrophysical problems to computer scientists at CS conferences and workshops, while also bringing ideas from astrophysics back into machine learning. Problems like working with sparse observations, high-dimensional parameter spaces, and expensive simulations have pushed me to think differently about generative modeling, emulators, and inference. I love seeing techniques developed in one field find entirely new applications in another.</p>
+<p><strong>Something I learned this year:</strong> I've learned how much scientific conclusions can depend on how we explore uncertainty. In our black-hole population synthesis work, varying one parameter at a time seemed like a reasonable way to explore a model, but it missed important interactions between parameters and substantially underestimated the range of possible outcomes. It's made me much more conscious of the assumptions hidden in seemingly standard scientific workflows.</p>
+<p><strong>What I'm excited about for 2027:</strong> I'm excited to keep working at the intersection of machine learning and the physical sciences, particularly on generative models that make computationally expensive scientific inference more accessible without compromising reliability. I'm also looking forward to continuing to bring ideas between the CS and astrophysics communities and finding new problems where the two fields can learn from each other.</p>
+<p><strong>Fun fact:</strong> I'm a huge Studio Ghibli fan! During my undergraduate years at Berkeley, I actually taught a student-led course on Studio Ghibli films. We'd explore the historical and cultural context behind each film, discuss its themes and influences, then watch the film together and have group discussions. It was one of my favorite things I've done outside of research!</p>
+<div style="clear:both;"></div>
 
 <p>For all updates, see our <a href="/news/">News</a> page. Happy holidays, and see you in 2027! ✨</p>
 <p><em>Floor and the GW Paleontology Lab</em></p>
