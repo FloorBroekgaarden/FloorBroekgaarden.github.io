@@ -611,7 +611,7 @@ details[open] summary::after {
   <li><a href="https://arxiv.org/abs/2610.00528" target="_blank"><em>Best practices in software citation</em></a>, led by group member <strong>Phil Van-Lane</strong>, with a large collaboration. The paper looks at cultural barriers, community norms, gaps in technical infrastructure, and the new challenges of AI-assisted research. It gives recommendations for researchers, software developers, and journals, and argues that journal editors and publishers are the place where change can happen fastest. <a href="/publications/#vanlane2026software">[read more]</a></li>
   <li><a href="https://arxiv.org/abs/2609.28622" target="_blank"><em>A Practical Primer on Software Citation in Research</em></a>: a short guide for (early-career) researchers on how to cite the software you use, and how to make your own software easy to cite, with examples from astronomy. With Phil Van-Lane, <strong>Sasha Levina</strong>, and many others. <a href="/publications/#broekgaarden2026software">[read more]</a></li>
 </ul>
-<p>Thank you to NASA HPOSS and TWSC for supporting this work!</p>
+<p>We also improved the <a href="https://flatironinstitute.github.io/software-citation-station/" target="_blank">Software Citation Station</a>, our tool for finding the right acknowledgement text and BibTeX for the software you use, now a project of the Flatiron Institute maintained by Tom Wagg, Floor, and Phil Van-Lane. Thank you to NASA HPOSS and TWSC for supporting this work!</p>
 
 <h2>🔭 Spotlight: Steffani Grondin</h2>
 
@@ -643,11 +643,13 @@ details[open] summary::after {
 
 <h2>📄 New papers</h2>
 <ul>
+  <li>Broekgaarden et al.: <em>How Common Are Common Envelopes?</em> Quantifying their role in forming gravitational-wave sources, accepted! <a href="/publications/#broekgaarden2026ce">[read more]</a></li>
   <li>Grondin et al.: a framework for linking pre- and post-common-envelope binaries using star clusters (ApJ). <a href="/research-blog/#grondin2026ce">[read more]</a></li>
+  <li>Smith et al.: <em>Massquerade</em>, how mass ratio reversals shape binary black hole merger rates and mass distributions (ApJ). <a href="/publications/#massquerade2026">[read more]</a></li>
   <li>Levina et al.: how analytical star formation history models affect gravitational-wave source populations (ApJ). <a href="/research-blog/#levina2026sfh">[read more]</a></li>
   <li>Romagnolo et al.: <em>Wind Atlas II</em>, accepted. <a href="/publications/#romagnolo2026windatlas2">[read more]</a></li>
   <li>Ristić et al.: outflows from 25 GRνRMHD black hole accretion disk simulations, after 5+ years of work! <a href="/publications/#ristic2026disks">[read more]</a></li>
-  <li>Khadkikar, Zevin &amp; Broekgaarden: short GRBs allow for early neutron star mergers. <a href="/publications/#khadkikar2026dtd">[read more]</a></li>
+  <li>Khadkikar, Zevin &amp; Broekgaarden: short GRBs allow for early neutron star mergers (submitted). <a href="/publications/#khadkikar2026dtd">[read more]</a></li>
   <li>Broekgaarden: <em>Lower Your Rates</em>, on claims of a binary black hole merger-rate crisis. <a href="/publications/#broekgaarden2026lyr">[read more]</a></li>
   <li>The two software citation papers above.</li>
 </ul>

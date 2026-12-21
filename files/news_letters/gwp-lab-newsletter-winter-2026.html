@@ -163,8 +163,9 @@
   }
 
   /* Papers */
-  .paper { padding: .6em 0 .6em .9em; border-left: 3px solid var(--sky); margin-bottom: .7em; background: #fff; border-radius: 0 10px 10px 0; padding-right: .9em; }
-  .paper .who { font-weight: 700; color: var(--night); }
+  .paper { font-size: 9.7pt; line-height: 1.45; padding: .5em 0 .5em .9em; border-left: 3px solid var(--sky); margin-bottom: .5em; background: #fff; border-radius: 0 10px 10px 0; padding-right: .9em; }
+  .paper .who { display: block; font-weight: 700; color: var(--night); border-bottom: none; }
+  .paper a.who:hover { color: var(--coral); }
   .paper .where { font-size: 8.6pt; color: var(--muted); }
   .paper.feature { border-left-color: var(--coral); }
 
@@ -370,43 +371,52 @@
   <h2>New papers 📄</h2>
 
   <div class="paper feature">
-    <div class="who">Van-Lane et al. — Best practices in software citation</div>
+    <a class="who" href="https://floorbroekgaarden.github.io/publications/#broekgaarden2026ce">Broekgaarden et al. — How Common Are Common Envelopes? Quantifying Their Role in Forming Gravitational-Wave Sources →</a>
+    Accepted! Led by Floor, with many group members. Is common-envelope evolution needed to form the merging black holes and neutron stars that LIGO, Virgo, and KAGRA detect? Across <strong>over 200 population-synthesis simulations</strong>, binary black hole and black hole–neutron star models range from "all through a common envelope" to "none", while matching the same observed merger rates. Merger rates alone cannot tell us how these systems formed.
+  </div>
+
+  <div class="paper feature">
+    <a class="who" href="https://floorbroekgaarden.github.io/publications/#vanlane2026software">Van-Lane et al. — Best practices in software citation →</a>
     Led by group member <strong>Phil Van-Lane</strong>, with a large collaboration. Looks at cultural barriers, community norms, gaps in technical infrastructure, and the new challenges of AI-assisted research, and argues that journal editors and publishers are where change can happen fastest.
     <div class="where">arXiv:2610.00528</div>
   </div>
   <div class="paper feature">
-    <div class="who">Broekgaarden et al. — A Practical Primer on Software Citation in Research</div>
+    <a class="who" href="https://floorbroekgaarden.github.io/publications/#broekgaarden2026software">Broekgaarden et al. — A Practical Primer on Software Citation in Research →</a>
     A short guide for (early-career) researchers on how to cite the software you use, and how to make your own software easy to cite, with examples from astronomy. With Phil Van-Lane, <strong>Sasha Levina</strong>, and many others.
     <div class="where">arXiv:2609.28622</div>
   </div>
-  <p style="font-size:9.2pt; color:var(--muted); margin:-.2em 0 .9em;">Both software citation papers grew out of the NASA-funded Software Citation Workshop at UC San Diego. Thank you to NASA HPOSS and TWSC for supporting this work!</p>
+  <p style="font-size:9.2pt; color:var(--muted); margin:-.2em 0 .9em;">Both software citation papers grew out of the NASA-funded Software Citation Workshop at UC San Diego. We also improved the <a href="https://flatironinstitute.github.io/software-citation-station/"><strong>Software Citation Station</strong></a>, our tool for finding the right acknowledgement text and BibTeX for the software you use, now a project of the Flatiron Institute maintained by Tom Wagg, Floor, and Phil Van-Lane. Thank you to NASA HPOSS and TWSC for supporting this work!</p>
 
   <div class="cols-2" style="gap:1.1em;">
     <div>
       <div class="paper">
-        <div class="who">Grondin et al. — ApJ</div>
+        <a class="who" href="https://floorbroekgaarden.github.io/publications/#grondin2026ce">Grondin et al. — ApJ →</a>
         A framework for linking pre- and post-common-envelope binaries using star clusters.
       </div>
       <div class="paper">
-        <div class="who">Levina et al. — ApJ</div>
+        <a class="who" href="https://floorbroekgaarden.github.io/publications/#levina2026sfh">Levina et al. — ApJ →</a>
         How analytical star formation history models affect gravitational-wave source populations.
       </div>
       <div class="paper">
-        <div class="who">Romagnolo et al. — Wind Atlas II</div>
+        <a class="who" href="https://floorbroekgaarden.github.io/publications/#massquerade2026">Smith et al. — Massquerade, ApJ →</a>
+        How mass ratio reversals shape binary black hole merger rates and mass distributions.
+      </div>
+      <div class="paper">
+        <a class="who" href="https://floorbroekgaarden.github.io/publications/#romagnolo2026windatlas2">Romagnolo et al. — Wind Atlas II →</a>
         Black hole formation at solar metallicity, with 14 stellar wind prescriptions. Accepted in the Open Journal of Astrophysics.
       </div>
     </div>
     <div>
       <div class="paper">
-        <div class="who">Ristić et al.</div>
+        <a class="who" href="https://floorbroekgaarden.github.io/publications/#ristic2026disks">Ristić et al. →</a>
         Outflows from 25 GRνRMHD black hole accretion disk simulations, after 5+ years of work!
       </div>
       <div class="paper">
-        <div class="who">Khadkikar, Broekgaarden &amp; Zevin</div>
-        Short gamma-ray bursts allow for early neutron star mergers.
+        <a class="who" href="https://floorbroekgaarden.github.io/publications/#khadkikar2026dtd">Khadkikar, Broekgaarden &amp; Zevin →</a>
+        Submitted! Led by <strong>Sanika Khadkikar</strong>: short gamma-ray bursts allow for early neutron star mergers.
       </div>
       <div class="paper">
-        <div class="who">Broekgaarden — Lower Your Rates</div>
+        <a class="who" href="https://floorbroekgaarden.github.io/publications/#broekgaarden2026lyr">Broekgaarden — Lower Your Rates →</a>
         On claims of a binary black hole merger-rate crisis. Accepted in the Open Journal of Astrophysics.
       </div>
     </div>
@@ -415,7 +425,7 @@
   <div class="spacer"></div>
 
   <div class="banner">
-    <div>Read summaries of all our papers, with figures, on our website.</div>
+    <div>Click any paper title to read its summary, with figures, on our website.</div>
     <a class="pill" href="https://floorbroekgaarden.github.io/publications/">Publications →</a>
   </div>
 

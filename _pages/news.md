@@ -54,6 +54,11 @@ author_profile: true
 </div>
 
 <div class="news-item">
+  <div class="news-date">Dec 9, 2026</div>
+  <div class="news-text">📄🎉 <strong>Tyler Smith</strong>'s paper <a href="https://scixplorer.org/abs/2026ApJ..1013..129S/abstract" target="_blank"><em>Massquerade: Impacts of Mass Ratio Reversals on Binary Black Hole Merger Rates and Mass Distributions</em></a> is ✨officially✨ published in <strong>ApJ</strong>! 🎭 Huge congrats, Tyler, and to co-authors Floor, Sasha Levina, Amedeo Romagnolo, Manasvini Komandur, Melanie Santiago, and Kyle Rocha! 💫 <a href="/publications/#massquerade2026">[read more]</a></div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Dec 3, 2026</div>
   <div class="news-text"><img src="/images/news/12_03_2026/melanie-santiago-strand.jpg" class="news-img" alt="Melanie Santiago giving a STRAND seminar talk, presenting a slide titled 'Observational benchmarks to compare our results to' on double white dwarfs and D6 hypervelocity stars">🎤 Double <a href="/strand/">STRAND</a> seminar, including a fantastic talk by <strong>Melanie Santiago</strong> and a talk by <strong>Ania Lu</strong> (Perimeter)! Thank you both for the great talks and discussions!</div>
 </div>
