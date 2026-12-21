@@ -13,6 +13,22 @@ author_profile: true
 </style>
 
 <div class="news-item">
+  <div class="news-date">Dec 21, 2026</div>
+  <div class="news-text">📄🎉 The <a href="https://arxiv.org/abs/2606.28515" target="_blank"><em>Lower Your Rates: On Claims of a Binary Black Hole Merger-Rate Crisis</em></a> paper has been accepted for publication in the <strong>Open Journal of Astrophysics</strong>! 🥳 <a href="/publications/#broekgaarden2026lyr">[read more]</a> · <a href="https://floorbroekgaarden.github.io/lower-your-rates/" target="_blank">[interactive figures]</a></div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Dec 18, 2026</div>
+  <div class="news-text">📰✨ The UC San Diego <a href="/files/news_letters/A%26A%202026%20Year-End%20Newsletter_Volume2.pdf" target="_blank"><strong>Astronomy &amp; Astrophysics 2026 Year-End Newsletter</strong></a> (Volume 2) is out, and several GW Paleontology group members are featured! 🥳<br>
+  🔭 <strong>Steffani Grondin</strong>'s common envelope work is highlighted in "Unraveling a fleeting moment in the lives of binary stars" <a href="/publications/#grondin2026ce">[paper]</a>, and she is listed for her <strong>AAS Harlow Shapley Visiting Lecturer</strong> appointment<br>
+  ⚛️ <strong>Marko Ristić</strong> is introduced as one of the department's new postdocs, and is honored for his <strong>APS Outstanding Dissertation Award</strong><br>
+  ✈️ <strong>Sasha Levina</strong> and <strong>Marko Ristić</strong> are honored for their <strong>ACME Visitor Positions</strong><br>
+  🎓 <strong>Matthew McCall</strong> is part of the department's inaugural class of B.S. graduates in Astronomy and Astrophysics<br>
+  💻 Floor is honored for her <strong>Better Scientific Software Fellowship Honorable Mention</strong><br>
+  Congrats, everyone! 💫</div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Dec 11, 2026</div>
   <div class="news-text">📄🎉 Please join me in congratulating <strong>Amedeo Romagnolo</strong> for getting his paper <a href="https://scixplorer.org/abs/2026arXiv260726147R/abstract" target="_blank"><em>Wind Atlas II</em></a> accepted for publication today! 🥳 Huge congrats, Amedeo! 💫 <a href="/publications/#romagnolo2026windatlas2">[read more]</a></div>
 </div>
