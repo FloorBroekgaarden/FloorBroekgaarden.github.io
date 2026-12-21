@@ -147,6 +147,421 @@ details[open] summary::after {
 
 <p class="blog-intro">Short posts, paper summaries, and research updates from the GW Paleontology Lab — covering both results from our group and highlights from the broader gravitational-wave and stellar astrophysics community. Meant as a resource for anyone wanting to stay up to date on the latest in gravitational-wave paleontology. Click any entry to expand it.</p>
 
+<details id="gwtc6">
+  <summary onclick="var d=this.closest('details');setTimeout(function(){if(d.open)history.replaceState(null,'','#'+d.id);else history.replaceState(null,'',location.pathname);},0)">GWTC-6.0: My Summary of the Full O4 Gravitational-Wave Catalog <span class="item-date">Dec 21, 2026</span></summary>
+  <div class="details-content">
+
+<p><em>O4 is done, and GWTC-6.0 is the full O4 catalog: 490 candidates, 100 of them new from O4c. As with my <a href="#gwtc5">GWTC-5 summary</a>, this summary is deliberately biased toward what the data tell us about the lives and deaths of massive (binary) stars. All figures come from the LVK papers and are reproduced here for educational commentary; please go to the originals for the authoritative results.</em></p>
+
+<h2>My (biased) summary in one go</h2>
+
+<div class="highlight-box">
+<ul style="margin:0; padding-left:1.3em;">
+  <li><strong>The catalog keeps growing, but O4c is all BBHs.</strong> 100 new candidates with p<sub>astro</sub> ≥ 0.5, 67 with FAR &lt; 1 yr<sup>−1</sup> and full source properties. Every one of those 67 is consistent with a BBH. No new BNS or NSBH made the cut.</li>
+  <li><strong>Three mass features: ~1.5, ~10 and ~33 M<sub>☉</sub>.</strong> The ~10 M<sub>☉</sub> peak sits at 10.00 ± 0.24 M<sub>☉</sub> and holds about half of all BBHs. The ~33 M<sub>☉</sub> feature is now clearest in the secondary mass (99.9%) and, importantly, the LVK says it is likely too low in mass to be the pair-instability pile-up. So one of the interesting mysteries is: what could cause this peak/feature in the mass distribution? CHE binaries? Triples? Dynamical formation? Or is there something about pair instability that we are missing?</li>
+  <li><strong>Spins are not isotropic.</strong> Isotropic tilts are disfavored at 98.3 to 99.9% credibility. Spins prefer to point above the orbital plane, most BHs spin slowly (86% have χ ≤ 0.5), and there is a real dearth of large anti-aligned spins. This hints that at least a significant part of the BBH population comes from isolated stellar evolution or another channel that prefers aligned spins.</li>
+  <li><strong>At least two BBH subpopulations.</strong> A dominant low-spin, near-equal-mass population plus a subdominant one with high spins (χ<sub>1</sub> ≈ 0.7) and broad mass ratios, making up 6.5% to 20.4% of BBHs depending on the model. This screams hierarchical mergers to me, but the LVK is (rightly) careful: in the end a formation channel, or a certain mix of formation channels, has to explain all the different features the LVK is finding. Most formation channels find it difficult to <em>only</em> make the more massive / spinning BBHs; you always also make a subset of smaller BBHs.</li>
+  <li><strong>The merger rate tracks star formation, slightly more shallowly than before.</strong> κ = 2.26 for BBHs (2.51 in GWTC-5), and no peak yet: z<sub>peak</sub> &gt; 1.0 at 99%. Very cool, and it highlights that we should keep improving the detectors and build future detectors like Einstein Telescope and Cosmic Explorer to investigate the high-redshift BBH population.</li>
+  <li><strong>Rates (z = 0, 90%):</strong> BBH 16.4 to 32.1, NSBH 5.0 to 31.8, BNS 3.9 to 107.7 Gpc<sup>−3</sup> yr<sup>−1</sup>. The BNS rate keeps coming down and may now be below the BBH rate! This is somewhat surprising, and makes scientists wonder whether there are enough BNS mergers in the Universe to produce all the gold that we see (which we think is made in these BNS mergers).</li>
+  <li><strong>Mass and spin correlate in interesting ways.</strong> χ<sub>eff</sub> and q change with primary mass, and χ<sub>eff</sub> and χ<sub>p</sub> are positively correlated (98.6% with the parametric model, only 80.6% with PixelPop). Nature is telling us we need multiple channels, or one channel with strongly mass-dependent physics.</li>
+</ul>
+</div>
+
+<h2>Part I: What is GWTC-6.0?</h2>
+
+<p>GWTC-6.0 adds O4c (28 Jan to 18 Nov 2025) to everything before it, closing out O4. The cumulative catalog now has <strong>490 transients</strong> with p<sub>astro</sub> ≥ 0.5, up from 391 in GWTC-5. The population paper uses the 303 most significant ones (FAR &lt; 0.25 yr<sup>−1</sup>): 298 BBHs, 2 probable BNSs and 3 probable NSBHs, 61 of them from O4c.</p>
+
+<p>O4c numbers in short: 1423 candidates passed FAR &lt; 2/day in at least one pipeline; 67 have FAR &lt; 1 yr<sup>−1</sup> and p<sub>astro</sub> ≥ 0.5 (purity 0.98 to 0.99); another 33 have p<sub>astro</sub> ≥ 0.5 but FAR ≥ 1 yr<sup>−1</sup>. All 100 together have a purity of about 0.90, and one candidate (GW250210_123213) was vetoed because it overlapped a loud glitch at LHO.</p>
+
+<table style="font-size:0.9em; border-collapse:collapse; margin: 1em 0; width:100%;">
+  <thead>
+    <tr style="background:#f0f0f0;">
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Run part</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Dates</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Days</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">LIGO BNS range</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Virgo range</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">3-detector time</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">No detector</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Hypervolume (10<sup>−3</sup> Gpc<sup>3</sup> yr)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">O4c</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">28 Jan to 18 Nov 2025</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">294.0</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">~160 (H), ~170 (L) Mpc</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">52 Mpc</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">27.6%</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">32.6%</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">4.51</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">O4b</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">10 Apr 2024 to 28 Jan 2025</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">293.1</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">~160 (H), ~170 (L) Mpc</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">53 Mpc</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">31%</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">11%</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">5.25</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">O4a</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">24 May 2023 to 16 Jan 2024</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">237.0</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">~160 Mpc (both)</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">not observing</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">n/a (LIGO only)</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">17%</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">5.28</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Two things stand out to me here. First, O4c had a lot of downtime: nothing was observing for a third of the run, partly because of a mid-run vent at both LIGO sites, after which the LIGO detectors came back at a somewhat lower BNS range. So O4c delivered about 75% of the sensitivity of O4b. Second, <strong>KAGRA joined O4c</strong> (peaking around 7.5 Mpc in July 2025)! But no KAGRA data are used in any GWTC-6.0 result, as its lower sensitivity means it doesn't detect many events.</p>
+
+<p>Virgo is quietly doing a lot of really good work: it contributed to 82% of the O4b and O4c public alerts and shrank the 90% sky area by at least 2× for about half of them. Having three detectors is really important for understanding where in the sky a BBH or BNS merger signal is coming from (triangulation), which can help point us in the right direction to find its host galaxy: a holy grail for better understanding the formation environments of these sources.</p>
+
+<p>The release comes with the usual set of companion papers: <a href="https://dcc.ligo.org/LIGO-P2600193/public" target="_blank">Introduction</a>, <a href="https://dcc.ligo.org/LIGO-P2600205/public" target="_blank">Methods</a>, <a href="https://dcc.ligo.org/LIGO-P2600202/public" target="_blank">Results (catalog)</a>, <a href="https://dcc.ligo.org/LIGO-P2600507/public" target="_blank">Populations</a>, Tests of GR, Cosmic expansion, Lensing, Open Data, plus a separate calibration paper using GW240925 and GW250207. I only cover the first four here. Next up is IR1, a six-month interim run starting mid-January 2027, which the LVK expects to add many hundreds more BBHs.</p>
+
+<h2>Part II: Results paper, the O4c events I find most interesting</h2>
+
+<p>The new BBHs mostly look like the ones we already had: component masses from 7.2 M<sub>☉</sub> (GW250911_074639) to 81 M<sub>☉</sub> (GW250711_032725), and χ<sub>eff</sub> mostly consistent with zero. Seven new BBHs have network SNR &gt; 20. But a handful push the extremes:</p>
+
+<table style="font-size:0.9em; border-collapse:collapse; margin: 1em 0; width:100%;">
+  <thead>
+    <tr style="background:#f0f0f0;">
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Event</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Why it stands out</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Key numbers (median, 90%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd; font-family:monospace;">GW250701_231746</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Unequal masses, nonzero χ<sub>eff</sub> and precession, seen by LIGO Livingston only</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">q = 0.25<sup>+0.05</sup><sub>−0.04</sub>, tightest q in the catalog; m<sub>1</sub> ≈ 53, m<sub>2</sub> ≈ 13 M<sub>☉</sub>; χ<sub>eff</sub> = 0.34 ± 0.07; χ<sub>p</sub> ≈ 0.34</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd; font-family:monospace;">GW250207_115645</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Second-loudest signal ever, closest new source</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">SNR 68.9; D<sub>L</sub> = 0.20<sup>+0.14</sup><sub>−0.07</sub> Gpc; used for the calibration paper</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd; font-family:monospace;">GW250830_102418</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Best-localized GW source to date</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">90% area 3 deg<sup>2</sup> (GW240615 had 6 deg<sup>2</sup> in GWTC-5)</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd; font-family:monospace;">GW250208_112702</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Heaviest and farthest new source</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">M = 129<sup>+41</sup><sub>−26</sub> M<sub>☉</sub>; D<sub>L</sub> = 8.7<sup>+5.9</sup><sub>−4.4</sub> Gpc; remnant ≥ 100 M<sub>☉</sub> with &gt; 50% probability; still lighter than GW231123 (M = 236 M<sub>☉</sub>)</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd; font-family:monospace;">GW250912_064008</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Most rapidly spinning</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">χ<sub>eff</sub> = 0.41<sup>+0.21</sup><sub>−0.26</sub>; χ<sub>1</sub> = 0.76; remnant spin 0.83</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd; font-family:monospace;">GW250211_022546</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Strongest precession</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">χ<sub>p</sub> = 0.62<sup>+0.28</sup><sub>−0.36</sub></td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd; font-family:monospace;">GW250813_021200, GW250818_020858</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Negative χ<sub>eff</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">χ<sub>eff</sub> ≈ −0.17 each</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd; font-family:monospace;">GW250810_142357</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Lightest BBH</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">M<sub>chirp</sub> = 7.61 M<sub>☉</sub>, M = 17.8 M<sub>☉</sub></td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd; font-family:monospace;">GW250206_212530</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">NSBH candidate with a lower-mass-gap primary (below the FAR threshold)</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">m<sub>1</sub> = 3.06<sup>+1.16</sup><sub>−0.83</sub> M<sub>☉</sub>; P(NS) ≈ 10%</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="fig-block">
+  <img src="/files/news/GWTC-6/results-fig4-o4c-masses.jpeg" alt="90% credible regions for the O4c candidates in primary vs secondary mass (top) and total mass vs mass ratio (bottom)" style="max-width:620px;">
+  <div class="fig-caption"><strong>Figure 4</strong> from the Results paper: 90% credible regions for the O4c candidates in m<sub>1</sub>–m<sub>2</sub> (top) and M–q (bottom), with a few events highlighted. Note the spread to low q at high total mass.</div>
+</div>
+
+<p>The unequal-mass BBH systems are my favorite. The LVK now routinely finds BBHs with mass ratios beyond 4:1 (the two black holes differ in mass by more than a factor of 4), which is really cool, as we wouldn't always expect the Universe to make such unequal-mass systems: it makes the system quite unbalanced in mass throughout its evolution. It's still nothing close to the star–BH systems Gaia is finding with mass ratios &gt; 10, but for BBHs that would be much harder (BHs always come from massive stars ≫ 1 M<sub>☉</sub>), and the sensitivities are very different.</p>
+
+<h2>Part III: Populations paper, the mass spectrum</h2>
+
+<p>The mass spectrum has three features: ~1.5, ~10 and ~33 M<sub>☉</sub>. The LVK compares a strongly parametrized default model ("Default CBC-6") with the flexible <strong>PixelPop</strong>, which I really like as a sanity check: where they agree, I trust the feature.</p>
+
+<table style="font-size:0.9em; border-collapse:collapse; margin: 1em 0; width:100%;">
+  <thead>
+    <tr style="background:#f0f0f0;">
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Feature</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">What GWTC-6.0 finds</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">My take</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">~1.5 M<sub>☉</sub> (NSs)</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">A peak or a plateau, cannot tell which</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Still only a handful of NS-containing systems</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">3 to 5 M<sub>☉</sub> (lower mass gap)</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">A completely empty gap is disfavored: the 1st-percentile rate there is 1.7 Gpc<sup>−3</sup> yr<sup>−1</sup> (0.22 with PixelPop), vs a probe limit of ~0.15</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Same conclusion as GWTC-5; the gap is not empty</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">~10 M<sub>☉</sub> peak</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">At 10.00 ± 0.24 M<sub>☉</sub> (9.89 with PixelPop), FWHM 1.6 to 1.9 M<sub>☉</sub>, contains ~half of all BBHs</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Very narrow and very robust. This is the feature pop synth needs to explain first</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">~33 M<sub>☉</sub> feature</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Peak in m<sub>2</sub> at 30.4 M<sub>☉</sub> (99.9%), in m<sub>1</sub> at 32.9 M<sub>☉</sub> (97.6%); broken power law breaks at 38.8 M<sub>☉</sub> and steepens from α = 1.5 to 5.6</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Now stronger in m<sub>2</sub> than in m<sub>1</sub>; the m<sub>1</sub> peak never exceeds 98% across analysis choices. Reanalyzing GWTC-5 with the new waveform choices also makes it more pronounced</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">~60 M<sub>☉</sub> mode</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">A possible second primary-mass mode in the subdominant (high-spin) population, not seen before</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">PixelPop finds it at 98.4% for q between 0.35 and 0.6. The LVK reads this as hierarchically-formed ~60 M<sub>☉</sub> BHs pairing with ~33 M<sub>☉</sub> companions. Model-dependent, but intriguing; it also helps the cosmology paper</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Upper end</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">GW231123 is the most massive BBH; negligible support above 200 M<sub>☉</sub>; causes a little island at m<sub>1</sub>, m<sub>2</sub> ≈ 120 M<sub>☉</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">No clean pair-instability gap, as in GWTC-5</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Mass ratio</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Overall consistent with a peak at q = 1; BBH power law β = 1.29; a secondary bump near q ≈ 0.15 from NSBHs</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Equal-mass preference persists</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="fig-block">
+  <img src="/files/news/GWTC-6/populations-fig3-mass-spectrum.jpeg" alt="Joint primary-secondary mass distribution from PixelPop and the marginal primary and secondary mass distributions">
+  <div class="fig-caption"><strong>Figure 3</strong> from the Populations paper: joint m<sub>1</sub>–m<sub>2</sub> distribution from PixelPop (left) and the marginal m<sub>1</sub> (blue) and m<sub>2</sub> (green) distributions (right). The ~10 M<sub>☉</sub> peak dominates, and the ~33 M<sub>☉</sub> peak and drop is sharper in m<sub>2</sub> than in m<sub>1</sub>. The m<sub>2</sub> ~100 M<sub>☉</sub> mode is driven by GW231123 alone.</div>
+</div>
+
+<p><strong>The big one for me: the ~33 M<sub>☉</sub> feature is likely too low in mass to be pair instability.</strong> For years a lot of the community has been tempted to read the 35 M<sub>☉</sub> bump as the pulsational pair-instability pile-up. The LVK now explicitly argues against that, and suggests the m<sub>1</sub> drop-off being shallower than the m<sub>2</sub> drop-off could come from hierarchical mergers filling in the high-mass end. If the bump is not PPISN, then what is it? Candidates are something in the stellar physics (core-mass thresholds, winds at low metallicity, mass transfer stability) or a dynamical channel that naturally pairs ~30 M<sub>☉</sub> BHs. This is where systematic comparisons with theory (and a lot of pop synth variations) are really needed.</p>
+
+<p><strong>The 10 M<sub>☉</sub> peak keeps getting sharper.</strong> Half of the BBHs in one narrow peak is a strong statement. The LVK notes isolated binary evolution can produce a similar peak through common envelope or stable mass transfer, with failed supernovae, triples and cluster remnants as alternatives.</p>
+
+<h2>Part IV: Spins, and how they correlate with mass</h2>
+
+<p>The spin results got a lot more interesting compared to GWTC-5. In short:</p>
+
+<ul>
+  <li><strong>Most BHs spin slowly:</strong> about 86% have χ ≤ 0.5.</li>
+  <li><strong>Tilts are not isotropic:</strong> isotropy is disfavored at 98.3% (default) to 99.9% (PixelPop). About 57% of BH spins point above the orbital plane (cos θ &gt; 0). In GWTC-5 the χ<sub>eff</sub> asymmetry was already there; now isotropic tilts are actually excluded.</li>
+  <li><strong>χ<sub>eff</sub> is skewed positive and correlated with χ<sub>p</sub>:</strong> Pearson coefficient 0.34, positive at 98.6% (but only 80.6% with PixelPop, so I personally would call this "likely" rather than established). There is a clear lack of systems with both negative χ<sub>eff</sub> and small χ<sub>p</sub>.</li>
+  <li><strong>χ<sub>eff</sub> broadens at unequal mass ratios</strong>, which replaces the old "χ<sub>eff</sub>–q anticorrelation" story with a "broadening" story. It also broadens with redshift.</li>
+</ul>
+
+<div class="fig-block">
+  <img src="/files/news/GWTC-6/populations-fig7-chieff-chip.jpeg" alt="Population distributions of the effective spin and precessing spin, and their joint distribution">
+  <div class="fig-caption"><strong>Figure 7</strong> from the Populations paper: χ<sub>eff</sub> (top left) and χ<sub>p</sub> (bottom left) population distributions, and their joint distribution (right). The dotted line marks the "cliff": hardly any BBHs with negative χ<sub>eff</sub> and small χ<sub>p</sub>.</div>
+</div>
+
+<p>The most exciting new result for me is that the LVK splits the BBHs into <strong>four primary-mass regions</strong> and finds that the spin and mass-ratio distributions genuinely change from region to region:</p>
+
+<table style="font-size:0.9em; border-collapse:collapse; margin: 1em 0; width:100%;">
+  <thead>
+    <tr style="background:#f0f0f0;">
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Region</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">m<sub>1</sub> range</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Spins and q</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Suggested interpretation (LVK)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">A</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">3 to 11.3 M<sub>☉</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">χ<sub>eff</sub> peaks at small positive values; q prefers equal mass</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Isolated-binary-like: aligned, low spins</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">B</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">11.3 to 21.7 M<sub>☉</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Broad χ<sub>eff</sub>, asymmetric q</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Dynamical with a 2G (hierarchical) component; but I think this could also still be isolated, or triples</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">C</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">21.7 to 40.5 M<sub>☉</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Equal masses, χ<sub>eff</sub> centered near zero</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Isolated, or dynamical, or the same channel as A with mass-dependent physics</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">D</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">&gt; 40.5 M<sub>☉</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Broad χ<sub>eff</sub>, asymmetric q</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">Dynamical with a 2G component</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="fig-block">
+  <img src="/files/news/GWTC-6/populations-fig8-mass-regions.jpeg" alt="Primary mass distribution and the effective spin and mass ratio distributions conditioned on primary mass, from PixelPop" style="max-width:600px;">
+  <div class="fig-caption"><strong>Figure 8</strong> from the Populations paper: primary mass distribution (top) and the χ<sub>eff</sub> (middle) and q (bottom) distributions conditioned on m<sub>1</sub>, from PixelPop. Narrow χ<sub>eff</sub> and equal masses in A and C, broader in B and D.</div>
+</div>
+
+<p><strong>My honest take:</strong> I love that this is now done in a data-driven way and that PixelPop and the parametric models largely agree. But I would still be careful with reading channels straight off these regions. The LVK itself notes that A and C could be one channel with a mass-dependent process, and most of the "negative χ<sub>eff</sub>" fractions are fractions of posterior support near zero, not lots of strongly anti-aligned systems. What I find most robust: the dearth of large anti-aligned spins and the non-isotropic tilts together say that a substantial fraction of BBHs came from a channel that knows about the orbital plane, i.e. isolated binaries (or AGN discs).</p>
+
+<p>The LVK also raises a fun puzzle: standard core-collapse kick models struggle to produce large spin tilts for BHs above ~15 M<sub>☉</sub>, so tilts at high mass need kicks, triples (Kozai–Lidov), dynamics or AGN migration traps. This is a super interesting result and a very cool mystery.</p>
+
+<h2>Part V: Merger rates and redshift evolution</h2>
+
+<p>The BBH rate is now known to about ±20%, the BNS rate keeps coming down, and the BBH rate still rises with redshift roughly like star formation, with no turnover in sight.</p>
+
+<table style="font-size:0.9em; border-collapse:collapse; margin: 1em 0; width:100%;">
+  <thead>
+    <tr style="background:#f0f0f0;">
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Category</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Default CBC-6 (90%)</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">PixelPop (90%)</th>
+      <th style="padding:0.4em 0.6em; border:1px solid #ddd;">Joint range (90%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">BBH, z = 0</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">25.8<sup>+6.3</sup><sub>−5.1</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">20.5<sup>+5.3</sup><sub>−4.1</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">16.4 to 32.1</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">BBH, z = 0.2</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">37.4<sup>+8.1</sup><sub>−6.4</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">31.0<sup>+6.4</sup><sub>−5.2</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">25.8 to 45.5</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">NSBH</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">13.6<sup>+13.4</sup><sub>−8.0</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">13.8<sup>+18.0</sup><sub>−8.8</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">5.0 to 31.8</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">BNS</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">15.4<sup>+30.1</sup><sub>−11.5</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">33.1<sup>+74.6</sup><sub>−27.1</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">3.9 to 107.7</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">All CBCs</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">55.6<sup>+39.1</sup><sub>−18.7</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">69.5<sup>+77.4</sup><sub>−33.6</sub></td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">36.0 to 146.9</td>
+    </tr>
+    <tr>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">IMBH (100 to 500 M<sub>☉</sub>)</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">≤ 0.010</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;">≤ 0.021</td>
+      <td style="padding:0.4em 0.6em; border:1px solid #ddd;"></td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size:0.9em; color:#555;">Units are Gpc<sup>−3</sup> yr<sup>−1</sup>; NSBH, BNS and all-CBC rates are at z = 0. A note to avoid confusion when reading the paper: the abstract quotes the BBH rate at z = 0, whereas Table 2 quotes it at z = 0.2 (where it is best measured). The joint ranges are the union of the two models' 90% intervals.</p>
+
+<p><strong>Redshift evolution.</strong> Fitting R(z) ∝ (1+z)<sup>κ</sup> gives κ = 2.26 ± 0.68 for BBHs (2.06 for all CBCs), consistent with the star formation rate (κ ≈ 2.7 at low z). The slope is again a bit shallower than before (2.51 in GWTC-5), and the rate uncertainty at z = 0.2 shrinks roughly as √N. No peak is found: z<sub>peak</sub> &gt; 1.0 at 99% credibility, which also rules out the lowest lensing-rate predictions.</p>
+
+<div class="fig-block">
+  <img src="/files/news/GWTC-6/populations-fig5-rate-redshift.jpeg" alt="CBC merger rate versus redshift compared to the star formation rate, the redshift power-law index, and the posterior on the peak redshift">
+  <div class="fig-caption"><strong>Figure 5</strong> from the Populations paper: CBC merger rate vs redshift compared to the SFR shape (left), the redshift power-law index κ (red) vs the Madau–Dickinson γ = 2.7 (center), and the posterior on the peak redshift (right).</div>
+</div>
+
+<p><strong>Why I care.</strong> The low-z slope is set by two ingredients: the delay-time distribution and how BBH formation depends on metallicity, convolved with the metallicity-dependent SFRD, S(Z,z). Long delay times flatten the slope, while restricting BBH formation to low metallicity pushes formation to earlier times and steepens it, so the two partly cancel. With κ still uncertain at the ±30% level, the data cannot yet separate them, and in my experience the choice of S(Z,z) alone can shift predicted slopes by a comparable amount. The LVK makes the same point: a rate tracking the SFR would require channels with short delay times (citing Boesky et al. 2024 and Schiebelbein-Zwack &amp; Fishbach 2026), but GWTC-6 is not yet strong enough to constrain the delay-time distribution. So I would not over-interpret the shallower slope yet, but it is a trend to watch. Also nice: the fractional uncertainty on the z = 0.2 CBC rate dropped by 32% compared to GWTC-5.</p>
+
+<p><strong>BNS rate.</strong> Coming down again, and the LVK notes the local BNS rate may now be below the BBH rate. GW170817 inflating the early BNS rates is slowly being washed out by the whole of O4 passing without a confident new BNS.</p>
+
+<h2>Part VI: Neutron-star systems (or the lack of them)</h2>
+
+<p>No new BNS or NSBH passed the significance threshold in O4c, so the NS side of the population is still built on 2 probable BNSs and 3 probable NSBHs.</p>
+
+<div class="event-card">
+  <div class="event-name">GW250206_212530 — the one to keep an eye on</div>
+  <p>An NSBH candidate with p<sub>astro</sub> &gt; 0.5 whose primary (3.06<sup>+1.16</sup><sub>−0.83</sub> M<sub>☉</sub>) sits right in the lower mass gap, with only ~10% probability of being an NS. It misses the FAR &lt; 1 yr<sup>−1</sup> threshold, so it is not in the population sample. Only GW250206 and GW250804_005531 have non-negligible BNS or NSBH probability among the O4c p<sub>astro</sub> &gt; 0.5 candidates. So not a significant event, but an interesting almost-significant candidate. It will be exciting to see if more similar events show up in future LVK runs with higher significance.</p>
+</div>
+
+<ul>
+  <li><strong>NSBH rate:</strong> 5.0 to 31.8 Gpc<sup>−3</sup> yr<sup>−1</sup>. <strong>BNS rate:</strong> 3.9 to 107.7 Gpc<sup>−3</sup> yr<sup>−1</sup>, which is still a huge range, but its upper end keeps dropping.</li>
+</ul>
+
+<p>For the short-GRB and kilonova crowd the lower BNS rate matters directly: BNS rates at the low end of the range would make it harder to explain the observed local sGRB rate with BNSs alone (depending on the jet opening angle), and put more weight on NSBHs.</p>
+
+<p>A small methods point to keep in mind: the population paper treats objects above 2.5 M<sub>☉</sub> as BHs and below as NSs, while the search classification uses a 3 M<sub>☉</sub> boundary. That matters exactly for events like GW250206.</p>
+
+<h2>Part VII: What this means for formation channels</h2>
+
+<p>The LVK's bottom line is that the mass, spin and redshift correlations are best explained by <strong>at least two subpopulations</strong>, but the data cannot yet tell isolated, dynamical and hierarchical channels apart. I agree with both halves of that sentence.</p>
+
+<p><strong>The subdominant population.</strong> The high-spin (χ<sub>1</sub> ≈ 0.7), broad-q population makes up 6.5<sup>+4.8</sup><sub>−4.4</sub>% of BBHs in the Two χ<sub>1</sub> Subpopulations model and 20.4<sup>+11.2</sup><sub>−7.6</sub>% in the Three m<sub>1</sub> Subpopulations model, i.e. a rate at z = 0.2 of 1.9<sup>+1.4</sup><sub>−1.3</sub> to 7.8<sup>+6.2</sup><sub>−2.7</sub> Gpc<sup>−3</sup> yr<sup>−1</sup>. A remnant spin of ~0.7 is the textbook signature of a previous merger, so hierarchical mergers are the obvious interpretation. The LVK notes that recent cluster work (Ye et al. 2026; O'Connor et al. 2026) finds 2G mergers involving lower-mass 1G BHs more common than older models predicted, which would help explain region B.</p>
+
+<p><strong>The dominant population.</strong> Low spins, near-equal masses, a preference for alignment, and a sharp 10 M<sub>☉</sub> peak: to me this still looks a lot like isolated binary evolution doing its thing, with common envelope or stable mass transfer setting the masses. What I would love to see next is a systematic comparison of the 10 and 33 M<sub>☉</sub> features and the region A vs C spin difference against pop synth model grids (COMPAS and friends), rather than single fiducial models.</p>
+
+<div class="question-box">
+  <div class="q-label">Things that worry me a bit (in a good way)</div>
+  <ul style="margin:0.3em 0 0; padding-left:1.3em;">
+    <li>The ~33 M<sub>☉</sub> feature is no longer a comfortable PPISN feature, so we need another explanation from stellar or dynamical physics.</li>
+    <li>χ<sub>eff</sub> (and maybe q) broadens with redshift. The LVK suggests hierarchical mergers were more common in the past, but tidal spin-up, asymmetric core collapse and accretion are listed as alternatives. Each of these makes testable predictions for pop synth. We should definitely explore this in new simulation models!</li>
+    <li>Large tilts above ~15 M<sub>☉</sub> are hard to make with standard SN kicks, which pushes toward dynamics, triples or AGN, or toward kick models we have not taken seriously enough. We should explore!</li>
+  </ul>
+</div>
+
+<p>Overall I think GWTC-6 is the first catalog where the question really shifts from <em>"which channel?"</em> to <em>"what is the mixing fraction as a function of mass and redshift?"</em>. That is a question pop synth plus flexible population inference is well suited to answer.</p>
+
+<h2>Part VIII: Methods paper, the bits that matter for interpreting the astrophysics</h2>
+
+<p>The methods paper is long and very thorough. The points I would keep in mind before using GWTC-6 results in a population or pop synth comparison:</p>
+
+<ul>
+  <li><strong>Waveforms.</strong> BBH parameters come from IMRPhenomXPHM_SpinTaylor, IMRPhenomXPNR and SEOBNRv5PHM for every event, plus NRSur7dq4 where it is valid. New for GWTC-6 are NSBH and tidal models (IMRPhenomNSBH, IMRPhenomXP_NRTidalv3, SEOBNRv4_ROM_NRTidalv2_NSBH).</li>
+  <li><strong>Two bugs, both fixed.</strong> An equatorial-asymmetry issue affected IMRPhenomXPNR, SEOBNRv5PHM and NRSur7dq4, mainly for high-mass, strongly precessing events; corrected reanalyses were run. A likelihood normalization error overestimated SNR by up to ~21% in the worst O4 case; O4a posteriors are released in both corrected and uncorrected form, and O4b and O4c use the corrected one. Population-level effects are only described qualitatively.</li>
+  <li><strong>Quasi-circular orbits only.</strong> All catalog models assume zero eccentricity, which can bias masses and spins. Eccentric analyses are published separately.</li>
+  <li><strong>Searches are mostly aligned-spin and (2,2)-only</strong>, which costs sensitivity for unequal-mass and precessing systems. Worth remembering when interpreting the dearth of strongly precessing, asymmetric systems: selection effects are handled through injections, but only as well as the injected population covers that region.</li>
+  <li><strong>p<sub>astro</sub> uses a GWTC-3-based population model</strong> (GstLAL uses a Salpeter-like model), so the classification of marginal events depends somewhat on the assumed population.</li>
+  <li><strong>cWB-BBH replaces cWB-2G</strong>, and GstLAL added an IMBH configuration for O4c, which matters for the high-mass end.</li>
+  <li><strong>NS/BH boundary:</strong> 3 M<sub>☉</sub> in the search classification, 2.5 M<sub>☉</sub> in the population paper.</li>
+  <li><strong>Spins are reported at infinite separation</strong>, evolved back from 20 Hz (or 0.97 f<sub>MECO</sub>), which is what you want for comparing with pop synth.</li>
+</ul>
+
+<h2>Final thoughts</h2>
+
+<p><strong>What I find most exciting:</strong></p>
+<ul>
+  <li>The spin–mass structure (regions A to D) is the most direct handle on formation channels we have had so far.</li>
+  <li>The ~33 M<sub>☉</sub> feature not being pair instability opens up a real theory question.</li>
+  <li>A sharp 10 M<sub>☉</sub> peak with half the BBHs is a gift for testing binary evolution physics (CE, stable mass transfer, SN prescriptions).</li>
+  <li>Isotropic spins are now excluded, so aligned channels must contribute.</li>
+  <li>O4 ends with 490 events and the data products are public through GWOSC, which is fantastic for open science.</li>
+</ul>
+
+<p><strong>What I find puzzling or want to see tested:</strong></p>
+<ul>
+  <li>How robust are the region boundaries (11.3, 21.7, 40.5 M<sub>☉</sub>) to the model choice, and do pop synth grids produce comparable mass-dependent spin changes?</li>
+  <li>Is the χ<sub>eff</sub> broadening with redshift real, and can pop synth reproduce it through metallicity evolution alone, without hierarchical mergers?</li>
+  <li>Is the ~60 M<sub>☉</sub> mode in the subdominant population real?</li>
+  <li>How much of the shallower redshift slope is delay times vs metallicity dependence vs S(Z,z) choices?</li>
+  <li>GW250701 and GW250206 deserve dedicated follow-up studies.</li>
+</ul>
+
+<p>Next stop: IR1 starting mid-January 2027, with many hundreds more BBHs expected. As always, all credit to the LVK for these results, and please read the original papers for the authoritative numbers.</p>
+
+<p class="caveat">Sources: <a href="https://dcc.ligo.org/LIGO-P2600193/public" target="_blank">Introduction (LIGO-P2600193)</a> · <a href="https://dcc.ligo.org/LIGO-P2600205/public" target="_blank">Methods (LIGO-P2600205)</a> · <a href="https://dcc.ligo.org/LIGO-P2600202/public" target="_blank">Results (LIGO-P2600202)</a> · <a href="https://dcc.ligo.org/LIGO-P2600507/public" target="_blank">Populations (LIGO-P2600507)</a></p>
+
+  </div>
+</details>
+
 <details id="newsletter-winter2026">
   <summary onclick="var d=this.closest('details');setTimeout(function(){if(d.open)history.replaceState(null,'','#'+d.id);else history.replaceState(null,'',location.pathname);},0)">📰 Lab Newsletter: Winter 2026 (what we've been up to since the summer) <span class="item-date">Dec 15, 2026</span></summary>
   <div class="details-content">
