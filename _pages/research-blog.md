@@ -594,9 +594,9 @@ details[open] summary::after {
 
 <p><strong>A huge thank you to all GROWL Task Force members!</strong></p>
 
-<p class="nl-names"><strong>Co-I Team:</strong> Floor Broekgaarden · Marko Ristić · Julia Haynes · Tyler Smith · Steffani Grondin · Melanie Santiago · Rhea Kumar · Sofia Alvarez Lopez · Sasha Levina · Kyle Rocha</p>
+<p class="nl-names"><strong>Co-I Team:</strong> Floor Broekgaarden · Marko Ristić · Julia Haynes · Tyler Smith · Steffani Grondin · Melanie Santiago · Rhea Senthil Kumar · Sofia Alvarez Lopez · Sasha Levina · Kyle Rocha</p>
 
-<p class="nl-names"><strong>UC San Diego:</strong> Jayanth Bharadwaj · Hsin Yu Ho · Nicholas Rodriguez · Edward Vu · Gurchit Singh · Saanika Kulkarni · Alexandre Riddell Franco · Naagaa Prachet Kadaba Pradeep · Bridie O'Boyle · Hannah Misner · Suoi-Nguon Pham · Ivan Escobedo · Christian Sanchez · Sam Nasri · Kiki Huang · Shreyesh Vankina · Aayan Lakhani · Amany Alodeh · Xingyu Chen · Ja'Mere Hamm · Haoyu (Harry) Miao · Ruochuan (Rica) Tang · Sainirnay Mantrala</p>
+<p class="nl-names"><strong>UC San Diego:</strong> Jayanth Bharadwaj · Hsin-Yu Ho · Nicholas Rodriguez · Edward Vu · Gurchit Singh · Saanika Kulkarni · Alexandre Riddell Franco · Naagaa Prachet Kadaba Pradeep · Bridie O'Boyle · Hannah Misner · Suoi-Nguon Pham · Ivan Escobedo · Christian Sanchez · Sam Nasri · Kiki Huang · Shreyesh Vankina · Aayan Lakhani · Amany Alodeh · Xingyu Chen · Ja'Mere Hamm · Haoyu (Harry) Miao · Ruochuan (Rica) Tang · Sainirnay Mantrala</p>
 
 <p class="nl-names"><strong>Other institutions &amp; abroad:</strong> Maryam Ahsan · Harshvardhan (Harry) · Tanush Agarwal · Prathmesh Shashwat · Teja Begari · Samiksha Chaudhary · Tanmoy Bhowmik · Ethan Figureido · Prathamesh Narayan Gupta · Sabah Ud Din Ahmad · Diego Vera · Nourane Benmahammed · Toni Akindemowo · Amanda Medjaouri · Hamza Ghani · Lucas Chen · Ananth Ramkumar · Mike Steele</p>
 
@@ -621,7 +621,7 @@ details[open] summary::after {
   <li>She was awarded <strong>Keck time</strong> as PI, and will observe 11–13 post-common-envelope white dwarf + main-sequence binaries on March 1, 2027.</li>
   <li>She won an <strong>AAS EPD mini-grant</strong> (one of only ~5) to organize a workshop at the AAS meeting.</li>
   <li>She is an <a href="https://aas.org/press/aas-announces-2026-shapley-lecturers" target="_blank">AAS Harlow Shapley Lecturer</a> for 2026.</li>
-  <li>She led an observing night at Lick Observatory for group members and undergraduate students, gave a talk in Ensenada, and presented at EuroWD in Vienna.</li>
+  <li>She led an observing night at Lick Observatory for group members and undergraduate students, and gave talks around the world, including in Ensenada.</li>
 </ul>
 
 <div class="nl-photos">
@@ -636,8 +636,10 @@ details[open] summary::after {
   <li><strong>NSF grant for GROWL</strong> ($508k, 2026–2029), which also funds hands-on outreach demos for schools and UC San Diego events.</li>
   <li><strong>Marko Ristić</strong> won a <strong>2026 GDS Outstanding Dissertation Award</strong> from the American Physical Society.</li>
   <li><strong>Tyler Smith</strong> won the <strong>José Flores-Velázquez Endowment Award in Astrophysics</strong> from UC Irvine (June).</li>
+  <li><strong>Floor</strong> received a <strong>Better Scientific Software Fellowship Honorable Mention</strong>.</li>
   <li><strong>Joseph Rodriguez</strong> won a <strong>FAMOUS travel award</strong> to attend the AAS meeting.</li>
   <li><strong>Sasha Levina</strong> and <strong>Marko Ristić</strong> were selected for ACME visitor positions in Europe (June).</li>
+  <li><strong>Kenneth Cervantes</strong> was accepted to an MSc program at Leiden University, and <strong>Matthew McCall</strong> to an MS program at USC.</li>
   <li><strong>Rhea Senthil Kumar</strong> passed her MS thesis in AI and Astrophysics. Congratulations, Rhea!</li>
   <li><strong>Sasha Levina</strong> designed our new lab logos 🦖</li>
 </ul>
@@ -651,22 +653,23 @@ details[open] summary::after {
   <li>Romagnolo et al.: <em>Wind Atlas II</em>, accepted. <a href="/publications/#romagnolo2026windatlas2">[read more]</a></li>
   <li>Ristić et al.: outflows from 25 GRνRMHD black hole accretion disk simulations, after 5+ years of work! <a href="/publications/#ristic2026disks">[read more]</a></li>
   <li>Khadkikar, Zevin &amp; Broekgaarden: short GRBs allow for early neutron star mergers (submitted). <a href="/publications/#khadkikar2026dtd">[read more]</a></li>
+  <li>Uno et al.: the population of radio hypernebulae from mass-transferring massive binaries, built on COMPAS simulations (submitted). <a href="/publications/#uno2026hypernebulae">[read more]</a></li>
   <li>Broekgaarden: <em>Lower Your Rates</em>, on claims of a binary black hole merger-rate crisis. <a href="/publications/#broekgaarden2026lyr">[read more]</a></li>
   <li>The two software citation papers above.</li>
 </ul>
 
 <h2>🎤 Talks, outreach, and lab life</h2>
-<p>Group members gave talks all over the world: <strong>Tyler Smith</strong>, <strong>Sasha Levina</strong>, and <strong>Alex Migala</strong> at the RESCEU-NBIA workshop in Tokyo; <strong>Joseph Rodriguez</strong>, <strong>Phil Van-Lane</strong>, <strong>Kyle Rocha</strong>, and Steffani in Ensenada; <strong>Melanie Santiago</strong> at EuroWD in Vienna and in STRAND; and STARTastro student <strong>Patricia Lau</strong> gave her first research talk. Floor gave colloquia at UNLV, Clemson, and Ohio State. We showed off our new gravity demo at the San Diego Dark Sky Festival in Julian, welcomed visitors Ruichong Hu (UNLV) and Milan Pesta (OSU), and Melanie organized a Breast Cancer Awareness 5K for the department. 💗</p>
+<p>Group members gave talks all over the world: <strong>Tyler Smith</strong>, <strong>Sasha Levina</strong>, and <strong>Alex Migala</strong> at the RESCEU-NBIA workshop in Tokyo; <strong>Joseph Rodriguez</strong>, <strong>Phil Van-Lane</strong>, <strong>Kyle Rocha</strong>, and Steffani in Ensenada; <strong>Melanie Santiago</strong> in STRAND (and she presented a poster at EuroWD in Vienna); and STARTastro student <strong>Patricia Lau</strong> gave her first research talk. Floor gave colloquia at UNLV, Clemson, and Ohio State. We showed off our new gravity demo at the San Diego Dark Sky Festival in Julian, welcomed visitors Ruichong Hu (UNLV) and Milan Pešta (OSU), and Melanie organized a Breast Cancer Awareness 5K for the department. 💗</p>
 
 <div class="nl-photos">
   <img src="/images/news/11_25_2026/sasha-levina-cosmic-fossils.jpg" alt="Sasha Levina presenting in Tokyo">
   <img src="/images/news/11_25_2026/tyler-smith-merger-rate.jpg" alt="Tyler Smith presenting in Tokyo">
-  <img src="/images/news/26_08_16/20260815_190442.JPG" alt="Gravity demo at the San Diego Dark Sky Festival">
+  <img src="/images/news/10_23_2026/osu-colloquium-title.jpg" alt="Floor presenting the title slide of her colloquium Simulation Silos: An Open Problem in Gravitational Wave Paleontology at Ohio State">
   <img src="/images/news/10_20_2026/breast-cancer-awareness-5k.jpg" alt="Breast Cancer Awareness 5K organized by Melanie Santiago">
   <img src="/images/gwp-news/26_08_6/Melanie-Poster-2026-08-06.png" alt="Melanie Santiago presenting her poster at EuroWD in Vienna">
   <img src="/images/gwp-news/26_08_12/pat1.jpg" alt="Patricia Lau presenting at the UCSD Summer Research Conference">
 </div>
-<div class="fig-caption">Sasha and Tyler in Tokyo; the gravity demo in Julian; Melanie's 5K; Melanie at EuroWD; Patricia at the UCSD Summer Research Conference.</div>
+<div class="fig-caption">Sasha and Tyler in Tokyo; Floor's colloquium at Ohio State; Melanie's 5K; Melanie's poster at EuroWD; Patricia at the UCSD Summer Research Conference.</div>
 
 <h2>🌟 Student spotlight</h2>
 
