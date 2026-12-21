@@ -636,6 +636,7 @@ details[open] summary::after {
   <li><strong>NSF grant for GROWL</strong> ($508k, 2026–2029), which also funds hands-on outreach demos for schools and UC San Diego events.</li>
   <li><strong>Marko Ristić</strong> won a <strong>2026 GDS Outstanding Dissertation Award</strong> from the American Physical Society.</li>
   <li><strong>Tyler Smith</strong> won the <strong>José Flores-Velázquez Endowment Award in Astrophysics</strong> from UC Irvine (June).</li>
+  <li><strong>Joseph Rodriguez</strong> won a <strong>FAMOUS travel award</strong> to attend the AAS meeting.</li>
   <li><strong>Sasha Levina</strong> and <strong>Marko Ristić</strong> were selected for ACME visitor positions in Europe (June).</li>
   <li><strong>Rhea Senthil Kumar</strong> passed her MS thesis in AI and Astrophysics. Congratulations, Rhea!</li>
   <li><strong>Sasha Levina</strong> designed our new lab logos 🦖</li>

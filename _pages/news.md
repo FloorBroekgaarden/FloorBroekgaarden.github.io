@@ -19,6 +19,11 @@ author_profile: true
 
 <div class="news-item">
   <div class="news-date">Dec 18, 2026</div>
+  <div class="news-text">✈️🎉 Congratulations to <strong>Joseph Rodriguez</strong> for winning a <strong>FAMOUS travel award</strong> to travel to the <strong>AAS meeting</strong>! Well deserved, Joseph! 💫</div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Dec 18, 2026</div>
   <div class="news-text">📰✨ The UC San Diego <a href="/files/news_letters/A%26A%202026%20Year-End%20Newsletter_Volume2.pdf" target="_blank"><strong>Astronomy &amp; Astrophysics 2026 Year-End Newsletter</strong></a> (Volume 2) is out, and several GW Paleontology group members are featured! 🥳<br>
   🔭 <strong>Steffani Grondin</strong>'s common envelope work is highlighted in "Unraveling a fleeting moment in the lives of binary stars" <a href="/publications/#grondin2026ce">[paper]</a>, and she is listed for her <strong>AAS Harlow Shapley Visiting Lecturer</strong> appointment<br>
   ⚛️ <strong>Marko Ristić</strong> is introduced as one of the department's new postdocs, and is honored for his <strong>APS Outstanding Dissertation Award</strong><br>
