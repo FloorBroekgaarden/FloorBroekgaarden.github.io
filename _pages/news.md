@@ -146,6 +146,11 @@ author_profile: true
 </div>
 
 <div class="news-item">
+  <div class="news-date">Oct 2026</div>
+  <div class="news-text"><img src="/images/news/10_2026/stellar-gala.jpg" class="news-img" alt="Melanie Santiago, Sasha Levina, Julia Haynes, Floor, and UC San Diego colleague Julie smiling at the Stellar Gala at night">🦋✨ In early October, <strong>Melanie Santiago</strong>, <strong>Sasha Levina</strong>, <strong>Julia Haynes</strong>, and Floor ran a star outreach stand with UC San Diego at the <strong>Stellar Gala</strong>, an evening raising money for monarch butterflies! 🌟 Thank you to everyone who stopped by, and to our UC San Diego colleague Julie for joining us!</div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Oct 2, 2026</div>
   <div class="news-text">🎤 Honored to give the <strong>Physics &amp; Astronomy Colloquium</strong> at the <strong>University of Nevada, Las Vegas (UNLV)</strong>! 🎰✨</div>
 </div>
