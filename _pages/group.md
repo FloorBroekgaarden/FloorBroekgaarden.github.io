@@ -253,7 +253,7 @@ author_profile: true
 <p style="font-size: 0.95em; line-height: 1.7;">Maryam Ahsan &middot; Harshvardhan (Harry) &middot; Tanush Agarwal &middot; Prathmesh Shashwat &middot; Teja Begari &middot; Samiksha Chaudhary &middot; Tanmoy Bhowmik &middot; Ethan Figureido &middot; Prathamesh Narayan Gupta &middot; Sabah Ud Din Ahmad &middot; Diego Vera &middot; Nourane Benmahammed &middot; Toni Akindemowo &middot; Amanda Medjaouri &middot; Hamza Ghani &middot; Lucas Chen &middot; Ananth Ramkumar &middot; Mike Steele</p>
 
 <h3 style="font-size: 1em; margin: 1.2em 0 0.4em;">Industry</h3>
-<p style="font-size: 0.95em; line-height: 1.7;">Ülgen Sarıkavak &middot; Kevin Hopp</p>
+<p style="font-size: 0.95em; line-height: 1.7;">Ülgen Sarıkavak &middot; Kevin Sapp</p>
 
 </div>
 
