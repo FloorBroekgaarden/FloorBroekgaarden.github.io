@@ -13,6 +13,11 @@ author_profile: true
 </style>
 
 <div class="news-item">
+  <div class="news-date">Dec 22, 2026</div>
+  <div class="news-text">📰✨ Our <a href="/files/news_letters/gwp-lab-newsletter-winter-2026.html"><strong>Winter 2026 Lab Newsletter</strong></a> is out! Read about everything the Gravitational-Wave Paleontology Lab has been up to since the summer: the GROWL Task Force, new papers, awards, and highlights from our group members. (Also available as a <a href="/files/news_letters/gwp-lab-newsletter-winter-2026.pdf">PDF</a>.)</div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Dec 21, 2026</div>
   <div class="news-text">📄🎉 The <a href="https://arxiv.org/abs/2606.28515" target="_blank"><em>Lower Your Rates: On Claims of a Binary Black Hole Merger-Rate Crisis</em></a> paper has been accepted for publication in the <strong>Open Journal of Astrophysics</strong>! 🥳 <a href="/publications/#broekgaarden2026lyr">[read more]</a> · <a href="https://floorbroekgaarden.github.io/lower-your-rates/" target="_blank">[interactive figures]</a></div>
 </div>
