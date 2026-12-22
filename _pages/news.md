@@ -136,6 +136,16 @@ author_profile: true
 </div>
 
 <div class="news-item">
+  <div class="news-date">Oct 14, 2026</div>
+  <div class="news-text">🇲🇽✨ <strong>Steffani Grondin</strong> and Ella Meyer (UBC/Geering Up Engineering Outreach) were invited to present the results of their outreach program, <em>"Under Northern Skies: Expanding Access to Astronomy Education for Girls and Educators in Rural British Columbia"</em>, at the first-ever in-person IAU NA-ROAD Women &amp; Girls in Astronomy Program meeting in Mexico City! 🌌</div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Oct 9, 2026</div>
+  <div class="news-text"><img src="/images/news/10_09_2026/steffani-maunakea-keck.jpg" class="news-img" alt="Steffani Grondin smiling on the summit of Maunakea, with the Keck I and II domes and clouds behind her">🔭🌺 <strong>Steffani Grondin</strong> is in Hawaiʻi for her first Keck run! She used LRIS on Keck I to take spectra of white dwarf + M dwarf candidate binaries in star clusters, which could include some new post-common-envelope systems 👀. She also went up to the summit of Maunakea (4,207 m above sea level!) and watched the sun set above the clouds as the domes opened. Read more on <a href="https://steffanigrondin.com/">Steffani's website</a>.</div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Oct 8, 2026</div>
   <div class="news-text"><img src="/images/news/10_08_2026/alessi12-pce%20labeled.png" class="news-img" alt="Artist impression of Alessi12-PCE by Sasha Levina: a 1.06 solar-mass white dwarf and an M4V dwarf on a 6.99-hour orbit, in front of the Alessi 12 star cluster">🎨✨ <strong>Sasha Levina</strong> made this amazing artist impression of <strong>Alessi12-PCE</strong>: a white dwarf + M dwarf binary that <strong>Steffani Grondin</strong> studies and has a <a href="https://arxiv.org/abs/2607.20611" target="_blank">new paper</a> on. Press release coming soon! Isn't this fantastic! 🤩 <a href="/publications/#grondin2026ce">[read more]</a></div>
 </div>
@@ -274,7 +284,7 @@ author_profile: true
 
 <div class="news-item">
   <div class="news-date">Jun 25, 2026</div>
-  <div class="news-text"><img src="/images/news/26_June_25/IMG_9505.jpg" class="news-img" alt="Steffani Grondin observing at the Lick telescope"><img src="/images/news/26_June_25/IMG_9510.jpg" class="news-img" alt="Group members and undergraduates at the Lick observing night"><strong>Steffani Grondin</strong> in action! Steffani was observing with the Lick telescope, and organized as part of this an observing night in which she invited group members and undergraduate students to join the observations and learn what it's like to take data (spectra) using some of the USA's best telescopes! Very fun!</div>
+  <div class="news-text"><img src="/images/news/26_June_25/IMG_9505.jpg" class="news-img" alt="Steffani Grondin observing at the Lick telescope"><img src="/images/news/26_June_25/IMG_9510.jpg" class="news-img" alt="Group members and undergraduates at the Lick observing night">🔭 <strong>Steffani Grondin</strong> in action! Steffani led a remote observing party on the 3-m Shane telescope at Lick Observatory, inviting group members and UCSD summer research undergrads (including Saina, Kamea, and Cass) to join. Together we took spectra with the Kast spectrograph, and everyone got to take their first data on a research telescope! Very fun!</div>
 </div>
 
 <div class="news-item">
